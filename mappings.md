@@ -12,4 +12,5 @@ Pressing <leader> you can see all the key mappings. Here you have some not so ob
 * `<C-i>` → Move to the prev change
 
 ## Resizing buffers
-TODO
+
+* `<C-j/k/h/l>` → Grow or decrease in the specified direction.
