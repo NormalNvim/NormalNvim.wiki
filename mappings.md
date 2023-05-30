@@ -1,4 +1,4 @@
-Pressing <leader> you can see all the key mappings. Here you have some not so obvious ones:
+Pressing `<leader> you can see all the key mappings. Here you have some not so obvious ones:
 
 ## Quick movement between buffers
 #### Normally when preparing a commit, you are gonna be working with 4-5 files.
