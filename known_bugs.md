@@ -1,1 +1,1 @@
-* Modifying nvim config files may some times cause the mouse to disable permanently until neovim is restarted as a side effect of lazy's hot reload. Specifically, it can hapen after the file plugins/2-behaviors.lua has been hot reloaded multiple times. [under research]
+No known bugs at the moment.
