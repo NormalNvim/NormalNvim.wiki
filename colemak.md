@@ -1,3 +1,4 @@
+```
 -- nvim keybindings we don't want to share (colemak-dh).
 -- note that "../utils/lsp.lua" will always prevail over "mappings.lua".
 
@@ -1125,3 +1126,4 @@ maps.n["L"]     = { "O<ESC>0", desc = "Add empty line without entering insert mo
 
 
 utils.set_mappings(maps)
+```
