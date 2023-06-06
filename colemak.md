@@ -1,4 +1,4 @@
-For now, I'm not adding the alternative colemak-dh mappings to the source code. Instead, please copy paste them into the mappings file from here. The are updated at the same time as I update the qwerty mappings, because I actually use colemak-dh myself.
+Copy paste this into the mappings file. These mappings are updated at the same time as the qwerty mappings, because I actually use colemak-dh myself. So rest assured.
 
 ```lua
 -- nvim keybindings we don't want to share (colemak-dh).
