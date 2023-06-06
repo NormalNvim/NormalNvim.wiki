@@ -1,3 +1,5 @@
+# This section is WIP
+
 Pressing `<leader>` you can see all the key mappings. But some of them don't use `<leader>` and therefore won't be listed. Here you can read about them.
 
 ## Quick movement between buffers
