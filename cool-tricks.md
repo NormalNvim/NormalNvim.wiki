@@ -16,3 +16,12 @@ These keybindings are useful to have a quick overview of the code.
 When you open a buffer, it is a good practice to check how many lines it has. That way you can mentally calculate how many paginations will take to reach anywhere!
 
 Another good strategy is to memorize the line number of the stops of shift+PageUp/PageDown. That way you can have a good guess of the line number of any point of the buffer.
+
+
+## Tabs
+A tab contains buffers. By using tabs you can organize your buffers by context. For example: You can have a TAB with the buffers of the project you are working on, and then another TAB with the buffers of the .config files you are editing.
+
+| command    | effect         |
+|------------|----------------|
+| `tabnew`   | open a new tab |
+| `tabclose` | closes a tab   |
