@@ -1,116 +1,92 @@
-# This section is WIP
+These are basic keybindings. Press Space to see all the key mappings.
 
-Pressing `<leader>` you can see all the key mappings. But some of them don't use `<leader>` and therefore won't be listed. Here you can read about them.
+#### Opening files
 
-
-
-
-
-
-
-
-
-
-
-## Quick movement between buffers
-#### Normally when preparing a commit, you are gonna be working with 4-5 files.
-
-* `<C-e>` → Move to the prev buffer
-* `<C-n>` → Move to the next buffer
-
-#### On those files, you will make 4-5 changes before committing.
-
-* `<C-o>` → Move to the next change 
-* `<C-i>` → Move to the prev change
-
-## Resizing buffers
-
-* `<C-j/k/h/l>` → Grow or decrease in the specified direction.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#### Opening file explorer
-
-To toggle file explorer you need to press Space + e
-
-#### Opening terminal
-To toggle terminal you need to press F7
-
-#### Opening LSP symbols
-To toggle symbols outline you need to press Space + lS
+* To toggle the file explorer press Space + r
+* To toggle the project tree press Space + e
 
 #### Close buffer
-To close the current buffer you need to press Space + c
+To close the current buffer press Space + c
 
-#### Commenting
-To comment on a one or multiple lines you need to press Space + /
+#### Opening terminal
+To toggle terminal press F7
 
-#### Show line diagnostics
-To see line diagnostics you need to press g + l
+#### Opening LSP symbols
+To toggle the symbols tree press Space + lS
 
-#### Hover document
-To hover over a document you need to press Shift + k
+#### Show diagnostics
+To see line diagnostics press Space + lD
 
-#### Open rename prompt
-
-To open rename prompt you need to press Space + lr
-
-#### Go to definition
-To go to the definition you need to press g + d
+#### Open rename symbol
+To open rename symbol press Space + lr
 
 #### Code actions
-To use code actions you need to press Space + la
+To use code actions press Space + la
 
-#### Debugging
-To use the debugger you can press Space + D to see the available bindings and options
+#### Telescope word in project
+To find a word inside your project press Space + ff
 
-#### Telescope search
-To find files you need to press Space + ff
-
-#### Telescope grep
-To grep files you need to press Space + fw
+#### Telescope recent files
+To find recent files press Space + fo
 
 #### Telescope git status
-To get git status you need to press Space + gt
+To get git status press Space + gt
 
-#### Telescope old files
-To find old files you need to press Space + fo
+#### Git client
+To open the git client press Space + gg
+
+#### Navigate buffers
+To switch to the buffer on the left press [b
+
+To switch to the buffer on the right press ]b
+
+#### Navigate windows
+To switch to another window press Ctrl + h/l/k/j
+
+####Resizing window
+To resize a window press Ctrl + left/down/up/right arrow keys
 
 #### Which key
 You can use which key plugin to get a menu of some helpful key bindings by pressing Space
 
-#### Navigate buffers
-To switch to the left buffer you need to press [b
+#### Essential code motions
 
-To switch to the right buffer you need to press ]b
+To go and comment lines press gcc
 
-#### Navigate windows
-To switch to the left window you need to press Ctrl + h
+To go to definition press gd
 
-To switch to the right window you need to press Ctrl + l
+To go to reference press gr
 
-To switch to the top window you need to press Ctrl + k
+To go to help move your cursor over something and press gh
 
-To switch to the bottom window you need to press Ctrl + j
+To go to man press gm → To close man press Space + c
 
-####Resizing buffers
-To resize buffer to the left you need to press Ctrl + left key
+To to go file move your cursor over a file path and press gf
 
-To resize buffer to the right you need to press Ctrl + right key
+To go to the next change press ctrl + o
 
-To resize buffer to the top you need to press Ctrl + up key
+To go to the previous change press ctrl + o
 
-To resize buffer to the bottom you need to press Ctrl + down key
+#### Code documentation
+
+Normally NormalNvim auto generates the code documentation as you use it
+
+To preview a markdown file in the browser press Space + D + p
+
+To preview a markdown file in the browser as a mental map press Space + D + m
+
+To open the documentation of your project press (COMING SOON)
+
+To manually generate the documentation of your project press (COMING SOON)
+
+## Advanced
+
+#### Debugger
+To run (or continue) the debugger press Space + d + c
+
+#### Unit testing
+To run the unit test under the cursor press Space T + u
+
+To run all tests of the project press Space + T + a
+
+To run e2e tests press Space + T + e
