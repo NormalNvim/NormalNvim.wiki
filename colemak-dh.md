@@ -1181,59 +1181,6 @@ maps.v["<C-o>"] = { "<C-i>", desc = "Go to prev change (colemak-dh remap)" }
 maps.v["l"]     = { "o<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
 maps.v["L"]     = { "O<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
 
--- colemak-dh remaps (terminal) -----------------------------------------------
--- These remaps exchange the position of some keys
-
--- movement keys
-maps.t["m"]     = { "h", desc = "Movement left (colemak-dh remap)" }
-maps.t["n"]     = { "j", desc = "Movement down (colemak-dh remap)" }
-maps.t["e"]     = { "k", desc = "Movement up (colemak-dh remap)" }
-maps.t["i"]     = { "l", desc = "Movement right (colemak-dh remap)" }
-maps.t["M"]     = { "H", desc = "Movement left (colemak-dh remap)" }
-maps.t["N"]     = { "J", desc = "Movement down (colemak-dh remap)" }
-maps.t["E"]     = { "K", desc = "Movement up (colemak-dh remap)" }
-maps.t["I"]     = { "L", desc = "Movement right (colemak-dh remap)" }
-
--- insert
-maps.t["o"]     = { "i", desc = "Insert (colemak-dh remap)" }
-maps.t["O"]     = { "I", desc = "Insert (colemak-dh remap)" }
-
--- substitute
-maps.t["j"]     = { "s", desc = "Substitute (colemak-dh remap)" }
-maps.t["J"]     = { "S", desc = "Substitute (colemak-dh remap)" }
-
--- marker
-maps.t["w"]     = { "m", desc = "Marker (colemak-dh remap)" }
-maps.t["W"]     = { "M", desc = "Marker (colemak-dh remap)" }
-
--- next word first char
-maps.t["b"]     = { "w", desc = "Next word first char (colemak-dh remap)" }
-maps.t["B"]     = { "W", desc = "Next word first char (colemak-dh remap)" }
-
--- search next
-maps.t["k"]     = { "n", desc = "Search next (colemak-dh remap)" }
-maps.t["K"]     = { "N", desc = "Search prev (colemak-dh remap)" }
-
--- next word
-maps.t["t"]     = { "e", desc = "Next word (colemak-dh remap)" }
-maps.t["T"]     = { "E", desc = "Next word (colemak-dh remap)" }
-
--- prev word
-maps.t["s"]     = { "b", desc = "Prev word (colemak-dh remap)" }
-maps.t["S"]     = { "B", desc = "Prev word (colemak-dh remap)" }
-
--- find till
-maps.t["h"]     = { "t", desc = "Find untill (colemak-dh remap)" }
-maps.t["H"]     = { "T", desc = "Find untill (colemak-dh remap)" }
-
--- ctrl-i / ctrl-o
-maps.t["<C-i>"] = { "<C-o>", desc = "Go to next change (colemak-dh remap)" }
-maps.t["<C-o>"] = { "<C-i>", desc = "Go to prev change (colemak-dh remap)" }
-
--- add empty line
-maps.t["l"]     = { "o<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
-maps.t["L"]     = { "O<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
-
 
 utils.set_mappings(maps)
 ```
