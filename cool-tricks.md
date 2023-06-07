@@ -23,5 +23,5 @@ A tab contains buffers. By using tabs you can organize your buffers. For example
 
 | command    | effect         |
 |------------|----------------|
-| `tabnew`   | open a new tab |
-| `tabclose` | closes a tab   |
+| `:tabnew`   | open a new tab |
+| `:tabclose` | closes a tab   |
