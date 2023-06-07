@@ -36,9 +36,9 @@ To get git status press Space + gt
 To open the git client press Space + gg
 
 #### Navigate buffers
-To switch to the buffer on the left press [b
 
-To switch to the buffer on the right press ]b
+*To switch to the buffer on the left press [b
+*To switch to the buffer on the right press ]b
 
 #### Navigate windows
 To switch to another window press Ctrl + h/l/k/j
@@ -53,35 +53,24 @@ You can use which key plugin to get a menu of some helpful key bindings by press
 
 #### Essential code motions
 
-To move the cursor to a posision of the visible screen press ENTER
-
-To go and comment lines press gcc
-
-To go to definition press gd
-
-To go to reference press gr
-
-To go to help set your cursor over something and press gh
-
-To go to man press gm → To close man press Space + c
-
-To to go file set your cursor over a file path and press gf
-
-To go to the next change press ctrl + o
-
-To go to the previous change press ctrl + i
+* To move the cursor to a posision of the visible screen press ENTER
+* To go and comment lines press gcc
+* To go to definition press gd
+* To go to reference press gr
+* To go to help set your cursor over something and press gh
+* To go to man press gm → To close man press Space + c
+* To to go file set your cursor over a file path and press gf
+* To go to the next change press ctrl + o
+* To go to the previous change press ctrl + i
 
 #### Code documentation
 
 Normally NormalNvim auto generates the code documentation as you use it.
 
-To preview a markdown file in the browser press Space + D + p
-
-To preview a markdown file in the browser as a mental map press Space + D + m
-
-To open the documentation of your project press (COMING SOON)
-
-To manually generate the documentation of your project press (COMING SOON)
+* To preview a markdown file in the browser press Space + D + p
+* To preview a markdown file in the browser as a mental map press Space + D + m
+* To open the documentation of your project press (COMING SOON)
+* To manually generate the documentation of your project press (COMING SOON)
 
 ## Pro
 
@@ -89,8 +78,7 @@ To manually generate the documentation of your project press (COMING SOON)
 To run (or continue) the debugger press Space + d + c
 
 #### Unit testing
-To run the unit test under the cursor press Space T + u
 
-To run all units tests of the project press Space + T + a
-
-To run e2e tests press Space + T + e
+* To run the unit test under the cursor press Space T + u
+* To run all units tests of the project press Space + T + a
+* To run e2e tests press Space + T + e
