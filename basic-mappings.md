@@ -43,7 +43,7 @@ To switch to the buffer on the right press ]b
 #### Navigate windows
 To switch to another window press Ctrl + h/l/k/j
 
-####Resizing window
+#### Resizing window
 To resize a window press Ctrl + left/down/up/right arrow keys
 
 #### Which key
