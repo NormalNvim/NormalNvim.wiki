@@ -1,1 +1,1 @@
-No known bugs at the moment.
+All known bugs have been solved and there are no known bugs at the moment.
