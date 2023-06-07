@@ -29,3 +29,15 @@ A tab contains buffers. By using tabs you can separate your buffers by context. 
 | g1t         | go to the tab 1 |
 
 In practice, by using tabs you can avoid having to run multiple instances on neovim in most scenarios.
+
+## Substitute in buffer
+We don't ship a plugin better than the substitution command, because there is not.
+
+`:%s /foo/bar/gc`
+
+Just remember the mnemonic rule is
+
+* **%** buffer
+* **s** substitute
+* **g** global
+* **c** confirm
