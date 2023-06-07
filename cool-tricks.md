@@ -1,7 +1,7 @@
 Here you will find find cool tricks that would not fit in the manual (or no would read them)
 
 ## Random
-* You can press 0 or ctrl+o to go the the first character of the line
+* You can press the key 0 to go the the first character of the line
 
 ## Quick movement
 These are useful to have a quick overview of the code.
