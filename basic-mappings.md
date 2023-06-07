@@ -1,4 +1,4 @@
-These are basic keybindings. Press Space to see all the key mappings.
+These are the basic keybindings. Press Space to see all the key mappings.
 
 #### Opening files
 
@@ -46,12 +46,7 @@ To switch to another window press Ctrl + h/l/k/j
 #### Resizing window
 To resize a window press Ctrl + left/down/up/right arrow keys
 
-#### Which key
-You can use which key plugin to get a menu of some helpful key bindings by pressing Space
-
-## Advanced
-
-#### Essential code motions
+#### code motions
 
 * To move the cursor to a posision of the visible screen press ENTER
 * To go and comment lines press gcc
@@ -63,16 +58,11 @@ You can use which key plugin to get a menu of some helpful key bindings by press
 * To go to the next change press ctrl + o
 * To go to the previous change press ctrl + i
 
-#### Code documentation
+#### Which key
+You can use which key plugin to get a menu of some helpful key bindings by pressing Space
 
-Normally NormalNvim auto generates the code documentation as you use it.
 
-* To preview a markdown file in the browser press Space + D + p
-* To preview a markdown file in the browser as a mental map press Space + D + m
-* To open the documentation of your project press (COMING SOON)
-* To manually generate the documentation of your project press (COMING SOON)
-
-## Pro
+## Advanced
 
 #### Debugger
 To run (or continue) the debugger press Space + d + c
@@ -82,3 +72,12 @@ To run (or continue) the debugger press Space + d + c
 * To run the unit test under the cursor press Space T + u
 * To run all units tests of the project press Space + T + a
 * To run e2e tests press Space + T + e
+
+#### Code documentation
+
+Normally NormalNvim auto generates the code documentation as you use it.
+
+* To preview a markdown file in the browser press Space + D + p
+* To preview a markdown file in the browser as a mental map press Space + D + m
+* To open the documentation of your project press (COMING SOON)
+* To manually generate the documentation of your project press (COMING SOON)
