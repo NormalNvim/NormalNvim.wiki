@@ -72,7 +72,7 @@ To run (or continue) the debugger press Space + d + c
 
 #### Code documentation
 
-Normally NormalNvim auto generates the code documentation as you use it.
+Normally NormalNvim auto generates the code documentation of your project
 
 * To open the documentation of your project press (COMING SOON)
 * To manually generate the documentation of your project press (COMING SOON)
