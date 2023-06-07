@@ -37,7 +37,8 @@ We don't ship a plugin better than the substitution command, because there is no
 
 Just remember the mnemonic rule is
 
+* *:*  start command of
 * **%** buffer
-* **s** substitute
+* **s** substitution
 * **g** global
 * **c** confirm
