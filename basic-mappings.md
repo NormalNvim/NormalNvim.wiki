@@ -49,6 +49,8 @@ To resize a window press Ctrl + left/down/up/right arrow keys
 #### Which key
 You can use which key plugin to get a menu of some helpful key bindings by pressing Space
 
+## Advanced
+
 #### Essential code motions
 
 To move the cursor to a posision of the visible screen press ENTER
@@ -81,7 +83,7 @@ To open the documentation of your project press (COMING SOON)
 
 To manually generate the documentation of your project press (COMING SOON)
 
-## Advanced
+## Pro
 
 #### Debugger
 To run (or continue) the debugger press Space + d + c
