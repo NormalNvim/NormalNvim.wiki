@@ -19,7 +19,7 @@ Another good strategy is to memorize the line number of the stops of shift+PageU
 
 
 ## Tabs
-A tab contains buffers. By using tabs you can organize your buffers by context. For example: You can have a TAB with the buffers of the project you are working on, and then another TAB with the buffers of the .config files you are editing.
+A tab contains buffers. By using tabs you can organize your buffers. For example: You can have a TAB with the buffers of the project you are working on, and then another TAB with the buffers of the .config files you are editing.
 
 | command    | effect         |
 |------------|----------------|
