@@ -6,10 +6,10 @@ Here you will find find cool tricks that would not fit in the manual (or no woul
 ## Quick movement
 These keybindings are useful to have a quick overview of the code.
 
-* You can press shift + PageUp/PageDown to move a 20% of the total document
-* You can press PageUp/PageDown to move 42 lines. The number of lines will be equal to the visible area.
-* You can press shift + up/down to move 7 lines
-* You can press up/down to move a single line
+* **Move 20%**: You can press shift + PageUp/PageDown to move a 20% of the total document
+* **Move 42**: You can press PageUp/PageDown to move 42 lines. The number of lines will be equal to the visible area.
+* **Move 7**: You can press shift + up/down to move 7 lines
+* **Move 1**: You can press up/down to move a single line
 
 When you open a buffer, it is a good practice to check how many lines it has. That way you can mentally calculate how many paginations will take to reach anywhere!
 
