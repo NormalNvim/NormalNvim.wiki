@@ -57,19 +57,19 @@ To go to definition press gd
 
 To go to reference press gr
 
-To go to help move your cursor over something and press gh
+To go to help set your cursor over something and press gh
 
 To go to man press gm → To close man press Space + c
 
-To to go file move your cursor over a file path and press gf
+To to go file set your cursor over a file path and press gf
 
 To go to the next change press ctrl + o
 
-To go to the previous change press ctrl + o
+To go to the previous change press ctrl + i
 
 #### Code documentation
 
-Normally NormalNvim auto generates the code documentation as you use it
+Normally NormalNvim auto generates the code documentation as you use it.
 
 To preview a markdown file in the browser press Space + D + p
 
@@ -87,6 +87,6 @@ To run (or continue) the debugger press Space + d + c
 #### Unit testing
 To run the unit test under the cursor press Space T + u
 
-To run all tests of the project press Space + T + a
+To run all units tests of the project press Space + T + a
 
 To run e2e tests press Space + T + e
