@@ -17,20 +17,17 @@ To toggle the symbols tree press Space + lS
 #### Show diagnostics
 To see line diagnostics press Space + lD
 
-#### Open rename symbol
-To open rename symbol press Space + lr
+#### Find word in project
+To find a word inside your project press Space + ff
+
+#### Find and replace in project
+To find and replace something in the entire project press Space + fr
+
+#### Find recent files
+To find recent files press Space + fo
 
 #### Code actions
 To use code actions press Space + la
-
-#### Telescope word in project
-To find a word inside your project press Space + ff
-
-#### Telescope recent files
-To find recent files press Space + fo
-
-#### Telescope git status
-To get git status press Space + gt
 
 #### Git client
 To open the git client press Space + gg
