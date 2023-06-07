@@ -4,7 +4,7 @@ Here you will find find cool tricks that would not fit in the manual (or no woul
 * You can press the key 0 to go the the first character of the line
 
 ## Quick movement
-These are useful to have a quick overview of the code.
+These keybindings are useful to have a quick overview of the code.
 
 * You can press shift + PageUp/PageDown to move a 20% of the total document
 * You can press PageUp/PageDown to move 42 lines. The number of lines will be equal to the visible area.
