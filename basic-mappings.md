@@ -77,7 +77,7 @@ Normally NormalNvim auto generates the code documentation as you use it.
 * To open the documentation of your project press (COMING SOON)
 * To manually generate the documentation of your project press (COMING SOON)
 
-You also have preview mode for markdown
+Markdown preview
 
 * To preview a markdown file in the browser press Space + D + p
 * To preview a markdown file in the browser as a mental map press Space + D + m
