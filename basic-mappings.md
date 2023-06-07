@@ -37,8 +37,8 @@ To open the git client press Space + gg
 
 #### Navigate buffers
 
-*To switch to the buffer on the left press [b
-*To switch to the buffer on the right press ]b
+* To switch to the buffer on the left press [b
+* To switch to the buffer on the right press ]b
 
 #### Navigate windows
 To switch to another window press Ctrl + h/l/k/j
