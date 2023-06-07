@@ -51,6 +51,8 @@ You can use which key plugin to get a menu of some helpful key bindings by press
 
 #### Essential code motions
 
+To move the cursor to a posision of the visible screen press ENTER
+
 To go and comment lines press gcc
 
 To go to definition press gd
