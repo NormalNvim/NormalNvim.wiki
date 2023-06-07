@@ -2,7 +2,7 @@ These are the basic keybindings. Press Space to see all the key mappings.
 
 #### Opening files
 
-* To toggle the file explorer press Space + r
+* To open the file explorer press Space + r → Close it with q
 * To toggle the project tree press Space + e
 
 #### Close buffer
