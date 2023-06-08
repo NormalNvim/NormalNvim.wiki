@@ -12,6 +12,7 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 --       -> clipboard
 --       -> search highlighting
 --       -> improved tabulation
+--       -> improved gg
 --       -> packages
 --       -> buffers/tabs                       [buffers]
 --       -> ui toggles                         [ui]
@@ -182,6 +183,47 @@ maps.v["<S-Tab>"] = { "<gv", desc = "unindent line" }
 maps.v["<Tab>"] = { ">gv", desc = "indent line" }
 maps.v["<"] = { "<gv", desc = "unindent line" }
 maps.v[">"] = { ">gv", desc = "indent line" }
+
+-- improved gg --------------------------------------------------------------
+maps.n["gg"] = {
+  function()
+    vim.g.minianimate_disable = true
+    vim.cmd("normal! gg0")
+    vim.g.minianimate_disable = false
+  end,
+  desc = "gg and go to the first position"
+}
+maps.n["G"] = {
+  function()
+    vim.g.minianimate_disable = true
+    vim.cmd("normal! G$")
+    vim.g.minianimate_disable = false
+  end,
+  desc = "G and go to the last position" }
+maps.v["gg"] = {
+  function()
+    vim.g.minianimate_disable = true
+    vim.cmd("normal! gg0")
+    vim.g.minianimate_disable = false
+  end,
+  desc = "gg and go to the first position (visual)"
+}
+maps.v["G"] = {
+  function()
+    vim.g.minianimate_disable = true
+    vim.cmd("normal! G$")
+    vim.g.minianimate_disable = false
+  end,
+  desc = "G and go to the last position (visual)"
+}
+maps.n["<C-a>"] = { -- to move to the previous position press ctrl + ii
+  function()
+    vim.g.minianimate_disable = true
+    vim.cmd("normal! gg0vG$")
+    vim.g.minianimate_disable = false
+  end,
+  desc = "Visually select all"
+}
 
 -- packages -----------------------------------------------------------------
 -- lazy
