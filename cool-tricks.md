@@ -43,3 +43,35 @@ Just remember the mnemonic rule is
 * **s** → substitution
 * **g** → global
 * **c** → confirm
+
+## Auto completion for code comments
+To my knowledge, NormalNvim is the only nvim distribution to support the official comment docstrings of most programming languages. To try it, write one of these auto completions.
+
+```
+# C#
+///
+
+# typescript/javascript
+/**
+
+# lua
+---
+
+# python
+"""
+```
+It will generate a block similar to this
+
+```
+/**
+ * What it does.
+ *
+ * @param a - Example parameter.
+ * @returns Something.
+ *
+ * @example
+ * ```
+ * write me later
+ * ```
+*/
+```
