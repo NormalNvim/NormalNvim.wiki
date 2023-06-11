@@ -45,10 +45,10 @@ Just remember the mnemonic rule is
 * **c** → confirm
 
 ## Auto completion for code comments
-At the time of writing this, NormalNvim is the only nvim distribution to support the official comment docstrings of most programming languages. To try it, write one of these auto completions.
+At the time of writing this, NormalNvim is the only nvim distribution to support the official comment docstrings of most programming languages. Try writing one of these auto completions.
 
 ```
-# C#
+# C#/rust
 ///
 
 # typescript/javascript
