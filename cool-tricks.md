@@ -62,7 +62,7 @@ To my knowledge, NormalNvim is the only nvim distribution to support the officia
 ```
 It will generate a block similar to this
 
-```
+```typescript
 /**
  * What it does.
  *
