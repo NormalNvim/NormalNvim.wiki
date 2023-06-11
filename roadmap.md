@@ -1,4 +1,4 @@
-* Adding branding (waiting designs).
+* Adding branding (waiting designs). → Organization an README.
 * Adding .gif images to the README.
 * Setup donations page.
 * Setup contributors page.
