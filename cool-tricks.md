@@ -1,4 +1,4 @@
-Here you will find find cool tricks that would not fit in the manual (or no would read them)
+Here you will find find cool tricks that would not fit in the manual (or no one would read them)
 
 ## Random
 * You can press the key 0 to go the the first character of the line
