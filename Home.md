@@ -4,3 +4,4 @@ Welcome to the NormalNvim wiki!
 * [alternative colemak-dh mappings](https://github.com/Zeioth/NormalNvim/wiki/colemak-dh)
 * [known bugs](https://github.com/Zeioth/NormalNvim/wiki/known_bugs)
 * [cool tricks](https://github.com/Zeioth/NormalNvim/wiki/cool-tricks)
+* [Project roadmap](https://github.com/Zeioth/NormalNvim/wiki/roadmap)
