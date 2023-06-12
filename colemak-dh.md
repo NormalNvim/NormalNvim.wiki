@@ -106,6 +106,11 @@ maps.n["<leader>q"] = {
   function() require("base.utils").confirm_quit() end,
   desc = "Quit"
 }
+maps.n["<Tab>"] = {
+  "<Tab>",
+  noremap = true, silent = true, expr = false,
+  desc = "FIX: Prevent TAB from behaving like <C-i>, as they share the same internal code"
+}
 
 -- clipboard ---------------------------------------------------------------
 -- only useful when the option clipboard is commented on ./1-options.lua
@@ -837,8 +842,8 @@ if is_available "telescope.nvim" then
   -- extra - spectre.nvim (search and replace in project)
   if is_available "nvim-spectre" then
     maps.n["<leader>fr"] = {
-      function() require("spectre").open() end,
-      desc = "Find and replace word in project",
+      function() require("spectre").toggle() end,
+      desc = "Toggle find and replace word in project",
     }
   end
 
@@ -1176,59 +1181,53 @@ maps.n["<C-o>"] = { "<C-i>", desc = "Go to prev change (colemak-dh remap)" }
 maps.n["l"]     = { "o<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
 maps.n["L"]     = { "O<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
 
-
 -- colemak-dh remaps (visual) -----------------------------------------------
 -- These remaps exchange the position of some keys
 
--- movement keys
-maps.v["m"]     = { "h", desc = "Movement left (colemak-dh remap)" }
-maps.v["n"]     = { "j", desc = "Movement down (colemak-dh remap)" }
-maps.v["e"]     = { "k", desc = "Movement up (colemak-dh remap)" }
-maps.v["i"]     = { "l", desc = "Movement right (colemak-dh remap)" }
-maps.v["M"]     = { "H", desc = "Movement left (colemak-dh remap)" }
-maps.v["N"]     = { "J", desc = "Movement down (colemak-dh remap)" }
-maps.v["E"]     = { "K", desc = "Movement up (colemak-dh remap)" }
-maps.v["I"]     = { "L", desc = "Movement right (colemak-dh remap)" }
+-- BUG: Temporary disabled until this BUG is solved in luasnip
+-- https://github.com/L3MON4D3/LuaSnip/issues/918
 
--- insert
-maps.v["o"]     = { "i", desc = "Insert (colemak-dh remap)" }
-maps.v["O"]     = { "I", desc = "Insert (colemak-dh remap)" }
-
--- substitute
-maps.v["j"]     = { "s", desc = "Substitute (colemak-dh remap)" }
-maps.v["J"]     = { "S", desc = "Substitute (colemak-dh remap)" }
-
--- marker
-maps.v["w"]     = { "m", desc = "Marker (colemak-dh remap)" }
-maps.v["W"]     = { "M", desc = "Marker (colemak-dh remap)" }
-
--- next word first char
-maps.v["b"]     = { "w", desc = "Next word first char (colemak-dh remap)" }
-maps.v["B"]     = { "W", desc = "Next word first char (colemak-dh remap)" }
-
--- search next
-maps.v["k"]     = { "n", desc = "Search next (colemak-dh remap)" }
-maps.v["K"]     = { "N", desc = "Search prev (colemak-dh remap)" }
-
--- next word
-maps.v["t"]     = { "e", desc = "Next word (colemak-dh remap)" }
-maps.v["T"]     = { "E", desc = "Next word (colemak-dh remap)" }
-
--- prev word
-maps.v["s"]     = { "b", desc = "Prev word (colemak-dh remap)" }
-maps.v["S"]     = { "B", desc = "Prev word (colemak-dh remap)" }
-
--- find till
-maps.v["h"]     = { "t", desc = "Find untill (colemak-dh remap)" }
-maps.v["H"]     = { "T", desc = "Find untill (colemak-dh remap)" }
-
--- ctrl-i / ctrl-o
-maps.v["<C-i>"] = { "<C-o>", desc = "Go to next change (colemak-dh remap)" }
-maps.v["<C-o>"] = { "<C-i>", desc = "Go to prev change (colemak-dh remap)" }
-
--- add empty line
-maps.v["l"]     = { "o<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
-maps.v["L"]     = { "O<ESC>0", desc = "Add empty line without entering insert mode (colemak-dh remap)" }
+-- -- movement keys
+-- maps.v["m"]     = { "h", desc = "Movement left (colemak-dh remap)" }
+-- maps.v["n"]     = { "j", desc = "Movement down (colemak-dh remap)" }
+-- maps.v["e"]     = { "k", desc = "Movement up (colemak-dh remap)" }
+-- maps.v["i"]     = { "l", desc = "Movement right (colemak-dh remap)" }
+-- maps.v["M"]     = { "H", desc = "Movement left (colemak-dh remap)" }
+-- maps.v["N"]     = { "J", desc = "Movement down (colemak-dh remap)" }
+-- maps.v["E"]     = { "K", desc = "Movement up (colemak-dh remap)" }
+-- maps.v["I"]     = { "L", desc = "Movement right (colemak-dh remap)" }
+--
+-- -- insert
+-- maps.v["o"]     = { "i", desc = "Insert (colemak-dh remap)" }
+-- maps.v["O"]     = { "I", desc = "Insert (colemak-dh remap)" }
+--
+-- -- substitute
+-- maps.v["j"]     = { "s", desc = "Substitute (colemak-dh remap)" }
+-- maps.v["J"]     = { "S", desc = "Substitute (colemak-dh remap)" }
+--
+-- -- marker
+-- maps.v["w"]     = { "m", desc = "Marker (colemak-dh remap)" }
+-- maps.v["W"]     = { "M", desc = "Marker (colemak-dh remap)" }
+--
+-- -- next word first char
+-- maps.v["b"]     = { "w", desc = "Next word first char (colemak-dh remap)" }
+-- maps.v["B"]     = { "W", desc = "Next word first char (colemak-dh remap)" }
+--
+-- -- search next
+-- maps.v["k"]     = { "n", desc = "Search next (colemak-dh remap)" }
+-- maps.v["K"]     = { "N", desc = "Search prev (colemak-dh remap)" }
+--
+-- -- next word
+-- maps.v["t"]     = { "e", desc = "Next word (colemak-dh remap)" }
+-- maps.v["T"]     = { "E", desc = "Next word (colemak-dh remap)" }
+--
+-- -- prev word
+-- maps.v["s"]     = { "b", desc = "Prev word (colemak-dh remap)" }
+-- maps.v["S"]     = { "B", desc = "Prev word (colemak-dh remap)" }
+--
+-- -- find till
+-- maps.v["h"]     = { "t", desc = "Find untill (colemak-dh remap)" }
+-- maps.v["H"]     = { "T", desc = "Find untill (colemak-dh remap)" }
 
 
 utils.set_mappings(maps)
