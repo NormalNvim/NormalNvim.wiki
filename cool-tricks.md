@@ -51,7 +51,7 @@ At the time of writing this, NormalNvim is the only nvim distribution to support
 # C#/rust
 ///
 
-# typescript/javascript
+# typescript/javascript/java
 /**
 
 # lua
