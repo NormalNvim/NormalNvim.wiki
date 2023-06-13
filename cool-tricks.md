@@ -32,7 +32,7 @@ A tab contains buffers. By using tabs you can separate your buffers by context. 
 In practice, by using tabs you can avoid having to run multiple instances on neovim in most scenarios.
 
 ## Substitute in buffer
-by pressing Space + f + b you get a beautiful UI for search in replace in buffer, which is the same as doing
+by pressing `Space + f + b` you get a beautiful UI for search in replace in buffer, which is the same as doing
 
     :%s /foo/bar/gc
 
