@@ -1,6 +1,6 @@
 Every time NormalNvim implements a new feature, we contribute to other open source projects. We believe Nvim distros are not a competition, and the more we all benefit from each other, the better will be for our users.
 
-* Suda → There is a key to save files as sudo.
+
 * Code auto completion for comments for the 13 most used programming languages
 
     * typescript
@@ -25,3 +25,5 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 * e2e tess → write and run your unit tests from within nvim.
 * Compile and run your code in nvim (WIP)
 * More powerful file exploring → Use neotree for your projects, and ranger for browsing filess across your computer with precission.
+* Ask ChatGPT
+* Save as sudo
