@@ -32,17 +32,11 @@ A tab contains buffers. By using tabs you can separate your buffers by context. 
 In practice, by using tabs you can avoid having to run multiple instances on neovim in most scenarios.
 
 ## Substitute in buffer
-We don't ship a plugin better than the substitution command, because there is not.
+by pressing Space + f + b you get a beautiful UI for search in replace in buffer, which is the same as doing
 
-`:%s /foo/bar/gc`
+    :%s /foo/bar/gc
 
-Just remember the mnemonic rule is
-
-* **:** → command of
-* **%** → buffer
-* **s** → substitution
-* **g** → global
-* **c** → confirm
+But more beautiful.
 
 ## Auto completion for code comments
 At the time of writing this, NormalNvim is the only nvim distribution to support the official comment docstrings of most programming languages. Try writing one of these auto completions.
