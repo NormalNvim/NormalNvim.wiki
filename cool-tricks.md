@@ -36,7 +36,7 @@ By pressing `Space + f + b` you get a beautiful UI for search in replace in buff
 
     :%s /foo/bar/gc
 
-But more beautiful.
+but more beautiful.
 
 ## Auto completion for code comments
 At the time of writing this, NormalNvim is the only nvim distribution to support the official comment docstrings of most programming languages. Try writing one of these auto completions.
