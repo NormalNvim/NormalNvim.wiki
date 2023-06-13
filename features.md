@@ -1,4 +1,4 @@
-Every time NormalNvim implements a new feature, we contribute to other open source projects. I want that every feature added to NormalNvim impacts possitively the whole vim and neovim community. We are not here for egos.
+Every time NormalNvim implements a new feature, we contribute to other open source projects. I want that every feature added to NormalNvim impacts possitively the whole vim and neovim community.
 
 
 * Code auto completion for comments for the 13 most used programming languages
