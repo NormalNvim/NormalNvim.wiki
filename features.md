@@ -28,4 +28,5 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 * More powerful file exploring → Use neotree for your projects, and ranger for browsing filess across your computer with precission.
 * Ask ChatGPT
 * Save as sudo
+* ENTER to teleport the cursor to any point of the visible screen.
 * Optional ColemakDH mappings.
