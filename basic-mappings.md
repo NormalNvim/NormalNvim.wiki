@@ -20,6 +20,9 @@ To see line diagnostics press Space + lD
 #### Find word in project
 To find a word inside your project press Space + ff
 
+#### Find and replace in buffer
+To find and replace something in the current buffer press Space + fb
+
 #### Find and replace in project
 To find and replace something in the entire project press Space + fr
 
