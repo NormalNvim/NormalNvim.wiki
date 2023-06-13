@@ -17,7 +17,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
     * kotlin
     * ruby
 
-* Search and replace (spectre)
+* Search and replace in project (spectre)
 * documentation generators → Auto generate documentation as you code!!!
 * documentation generators → Open documentation in browser.
 * markdown → preview an mental maps.
