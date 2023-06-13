@@ -17,7 +17,8 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
     * kotlin
     * ruby
 
-* Search and replace in project (spectre)
+* Nice UI to Search and replace in buffer (spectre)
+* Nice UI to Search and replace in project (spectre)
 * documentation generators → Auto generate documentation as you code!!!
 * documentation generators → Open documentation in browser.
 * markdown → preview an mental maps.
@@ -27,3 +28,4 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 * More powerful file exploring → Use neotree for your projects, and ranger for browsing filess across your computer with precission.
 * Ask ChatGPT
 * Save as sudo
+* Optional ColemakDH mappings.
