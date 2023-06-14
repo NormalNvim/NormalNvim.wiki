@@ -1194,9 +1194,6 @@ maps.n["L"]     = { "O<ESC>0", desc = "Add empty line without entering insert mo
 -- colemak-dh remaps (visual) -----------------------------------------------
 -- These remaps exchange the position of some keys
 
--- BUG: Temporary disabled until this BUG is solved in luasnip
--- https://github.com/L3MON4D3/LuaSnip/issues/918
-
 -- movement keys
 maps.x["m"]     = { "h", desc = "Movement left (colemak-dh remap)" }
 maps.x["n"]     = { "j", desc = "Movement down (colemak-dh remap)" }
