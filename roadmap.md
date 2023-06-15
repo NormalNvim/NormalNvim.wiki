@@ -1,7 +1,4 @@
 ## Very important
-* Adding branding (waiting designs). → Organization an README.
-* Adding .gif images to the README.
-* Setup donations page.
 * Setup contributors page.
 * Creating a landing page.
 
