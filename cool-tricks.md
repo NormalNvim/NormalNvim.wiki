@@ -5,6 +5,7 @@ Here you will find find cool tricks that would not fit in the manual (or no one 
 * You can visually select all with `ctrl+a` on normal mode.
 * In NormalNvim the key x doesn't yank. Take advantage of this in cases where you need to delete something before pasting without losing the clipboard.
 * You can explore the undo tree with Space+fu.
+* You can move to the next matching element with %. We ship an improved version that can be used over anything. Try it!
 
 ## Quick movement
 These keybindings are useful to have a quick overview of the code.
