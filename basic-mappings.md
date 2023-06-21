@@ -8,6 +8,9 @@ These are the basic keybindings. Press Space to see all the key mappings.
 #### Close buffer
 To close the current buffer press Space + c
 
+#### Opening compiler
+To toggle terminal press F6
+
 #### Opening terminal
 To toggle terminal press F7
 
