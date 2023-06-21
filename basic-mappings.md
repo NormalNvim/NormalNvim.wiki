@@ -65,7 +65,9 @@ You can use which key plugin to get a menu of some helpful key bindings by press
 To run (or continue) the debugger press F5
 
 #### Opening compiler
-To toggle terminal press F6
+To toggle the compiler press F6
+
+To toggle the compiler results press Shift+F6
 
 #### Opening terminal
 To toggle terminal press F7
