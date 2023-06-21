@@ -6,7 +6,7 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 
 --    Sections:
 --
---       ## Core bindings
+--       ## Base bindings
 --       -> icons displayed on which-key.nvim
 --       -> standard operations
 --       -> clipboard
@@ -30,6 +30,7 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 --       -> toggleterm.nvim
 --       -> dap.nvim                           [debugger]
 --       -> tests                              [tests]
+--       -> toggletasks                        [compile/run]
 --       -> nvim-ufo
 --       -> code documentation                 [docs]
 --       -> ask chatgpt                        [neural]
@@ -187,13 +188,14 @@ maps.n["<ESC>"] = {
 maps.v["<S-Tab>"] = { "<gv", desc = "unindent line" }
 maps.v["<Tab>"] = { ">gv", desc = "indent line" }
 maps.v["<"] = { "<gv", desc = "unindent line" }
-maps.v[">"] = { ">gv", desc = "indent line" }
+maps.v[">"] = { ">gv", desc = "indent line" } -- BUGGED: When more than 2 lines selected, loses selection
 
 -- improved gg --------------------------------------------------------------
 maps.n["gg"] = {
   function()
     vim.g.minianimate_disable = true
-    vim.cmd("normal! gg0")
+    if vim.v.count > 0 then vim.cmd("normal! " .. vim.v.count .. "gg")
+    else vim.cmd("normal! gg0") end
     vim.g.minianimate_disable = false
   end,
   desc = "gg and go to the first position"
@@ -208,7 +210,8 @@ maps.n["G"] = {
 maps.v["gg"] = {
   function()
     vim.g.minianimate_disable = true
-    vim.cmd("normal! gg0")
+    if vim.v.count > 0 then vim.cmd("normal! " .. vim.v.count .. "gg")
+    else vim.cmd("normal! gg0") end
     vim.g.minianimate_disable = false
   end,
   desc = "gg and go to the first position (visual)"
@@ -416,8 +419,8 @@ if is_available "nvim-colorizer.lua" then
     { "<cmd>ColorizerToggle<cr>", desc = "Toggle color highlight" }
 end
 maps.n["<leader>ud"] = { ui.toggle_diagnostics, desc = "Toggle diagnostics" }
+maps.n["<leader>uD"] = { ui.set_indent, desc = "Change indent setting" }
 maps.n["<leader>ug"] = { ui.toggle_signcolumn, desc = "Toggle signcolumn" }
-maps.n["<leader>ui"] = { ui.set_indent, desc = "Change indent setting" }
 maps.n["<leader>ul"] = { ui.toggle_statusline, desc = "Toggle statusline" }
 maps.n["<leader>uL"] = { ui.toggle_codelens, desc = "Toggle CodeLens" }
 maps.n["<leader>un"] = { ui.change_number, desc = "Change line numbering" }
@@ -471,7 +474,6 @@ maps.n["<S-PageUp>"] = {
   end,
   desc = "Page up exactly 20% of the total size of the buffer",
 }
-
 
 -- -------------------------------------------------------------------------
 --
@@ -798,7 +800,14 @@ if is_available "telescope.nvim" then
   }
   maps.n["<leader>ft"] = {
     function()
-      require("telescope.builtin").colorscheme { enable_preview = true }
+      -- load color schemes before listing them
+      pcall(vim.api.nvim_command, "doautocmd User LoadColorSchemes")
+
+      -- Open telescope
+      pcall(require("telescope.builtin").colorscheme, { enable_preview = true })
+
+      -- Refresh heirline by manually triggeing its autocmd group.
+      pcall(vim.api.nvim_command, "doautocmd Heirline")
     end,
     desc = "Find themes",
   }
@@ -885,6 +894,28 @@ if is_available "telescope.nvim" then
       desc = "Find in undo tree",
     }
   end
+
+  -- extra - compiler
+if is_available "compiler.nvim" and
+   is_available "overseer.nvim" and
+   is_available "telescope.nvim" then
+  maps.n["<leader>lc"] = {
+    function() vim.cmd("CompilerOpen") end,
+    desc = "Open compiler",
+  }
+  maps.n["<leader>lC"] = {
+    function() vim.cmd("CompilerOpen") end,
+    desc = "Toggle compiler results",
+  }
+  maps.n["<F6>"] = {
+    function() vim.cmd("CompilerOpen") end,
+    desc = "Open compiler",
+  }
+  maps.n["<S-F6>"] = {
+    function() vim.cmd("CompilerToggleResults") end,
+    desc = "Toggle compiler resume",
+  }
+  end
 end
 
 -- toggleterm.nvim ----------------------------------------------------------
@@ -938,7 +969,7 @@ if is_available "nvim-dap" then
     function() require("dap").restart_frame() end,
     desc = "Debugger: Restart",
   } -- Control+F5
-  maps.n["<F6>"] =
+  maps.n["<F4"] =
     { function() require("dap").pause() end, desc = "Debugger: Pause" }
   maps.n["<F9>"] = {
     function() require("dap").toggle_breakpoint() end,
@@ -981,7 +1012,7 @@ if is_available "nvim-dap" then
     desc = "Terminate Session (S-F5)",
   }
   maps.n["<leader>dp"] =
-    { function() require("dap").pause() end, desc = "Pause (F6)" }
+    { function() require("dap").pause() end, desc = "Pause (F4)" }
   maps.n["<leader>dr"] =
     { function() require("dap").restart_frame() end, desc = "Restart (C-F5)" }
   maps.n["<leader>dR"] =
