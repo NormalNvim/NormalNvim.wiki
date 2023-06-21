@@ -64,14 +64,14 @@ You can use which key plugin to get a menu of some helpful key bindings by press
 #### Debugger
 To run (or continue) the debugger press F5
 
-To stop the debugger press Shift+F5
+To stop the debugger press Shift + F5
 
 To insert a breakpoint press F9
 
 #### Opening compiler
 To toggle the compiler press F6
 
-To toggle the compiler results press Shift+F6
+To toggle the compiler results press Shift + F6
 
 #### Opening terminal
 To toggle terminal press F7
