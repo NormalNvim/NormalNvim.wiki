@@ -8,12 +8,6 @@ These are the basic keybindings. Press Space to see all the key mappings.
 #### Close buffer
 To close the current buffer press Space + c
 
-#### Opening compiler
-To toggle terminal press F6
-
-#### Opening terminal
-To toggle terminal press F7
-
 #### Opening LSP symbols
 To toggle the symbols tree press Space + lS
 
@@ -68,7 +62,13 @@ You can use which key plugin to get a menu of some helpful key bindings by press
 ## Advanced
 
 #### Debugger
-To run (or continue) the debugger press Space + d + c
+To run (or continue) the debugger press F5
+
+#### Opening compiler
+To toggle terminal press F6
+
+#### Opening terminal
+To toggle terminal press F7
 
 #### Unit testing
 
