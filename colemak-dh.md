@@ -578,7 +578,7 @@ if vim.fn.executable "lazygit" == 1 then -- if lazygit exists, show it
       if git_dir ~= "" then
         utils.toggle_term_cmd "lazygit"
       else
-        utils.brrr("Not a git repository", 4)
+        utils.notify("Not a git repository", 4)
       end
     end,
     desc = "ToggleTerm lazygit",
@@ -595,7 +595,7 @@ if vim.fn.executable "gitui" == 1 then -- if gitui exists, show it
           vim.cmd "TermExec cmd='gitui && exit'"
         end
       else
-        utils.brrr("Not a git repository", 4)
+        utils.notify("Not a git repository", 4)
       end
     end,
     desc = "ToggleTerm gitui",
@@ -896,26 +896,26 @@ if is_available "telescope.nvim" then
   end
 
   -- extra - compiler
-if is_available "compiler.nvim" and
-   is_available "overseer.nvim" and
-   is_available "telescope.nvim" then
-  maps.n["<leader>lc"] = {
-    function() vim.cmd("CompilerOpen") end,
-    desc = "Open compiler",
-  }
-  maps.n["<leader>lC"] = {
-    function() vim.cmd("CompilerOpen") end,
-    desc = "Toggle compiler results",
-  }
-  maps.n["<F6>"] = {
-    function() vim.cmd("CompilerOpen") end,
-    desc = "Open compiler",
-  }
-  maps.n["<S-F6>"] = {
-    function() vim.cmd("CompilerToggleResults") end,
-    desc = "Toggle compiler resume",
-  }
+  if is_available "compiler.nvim" and
+     is_available "overseer.nvim"  then
+    maps.n["<leader>lc"] = {
+      function() vim.cmd("CompilerOpen") end,
+      desc = "Open compiler",
+    }
+    maps.n["<leader>lC"] = {
+      function() vim.cmd("CompilerOpen") end,
+      desc = "Toggle compiler results",
+    }
+    maps.n["<F6>"] = {
+      function() vim.cmd("CompilerOpen") end,
+      desc = "Open compiler",
+    }
+    maps.n["<S-F6>"] = {
+      function() vim.cmd("CompilerToggleResults") end,
+      desc = "Toggle compiler resume",
+    }
   end
+
 end
 
 -- toggleterm.nvim ----------------------------------------------------------
