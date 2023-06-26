@@ -9,7 +9,7 @@ These are the basic keybindings. Press Space to see all the key mappings.
 To close the current buffer press Space + c
 
 #### Opening LSP symbols
-To toggle the symbols tree press Space + lS
+To toggle the symbols tree press Space + ls
 
 #### Show diagnostics
 To see line diagnostics press Space + lD
