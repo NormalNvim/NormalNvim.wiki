@@ -70,3 +70,24 @@ It will generate a block similar to this
  * ```
 */
 ```
+
+## New text objects
+You might be familiar with vim text objects. For example, `ciw` stands for `change inner word` and you can use it to replace the word under the cursor with your text very quick and easy. Learning these motions is essential to master vim. 
+
+Well, apart of the default text objects vim has, we also support the new text objects treesitter has. You can check them here, or in `/plugins/3-dev-core.lua` searching for `treesitter`.
+
+``` lua
+["ak"] = "@block.outer"          -- example: cak → change all block
+["ik"] = "@block.inner"          -- example: cik → change inner block
+["ac"] = "@class.outer"          -- example: cak → change all class
+["ic"] = "@class.inner"          -- example: cak → change inner class
+["a?"] = "@conditional.outer"    -- example: cak → change all condition
+["i?"] = "@conditional.inner"    -- example: cak → change inner condition
+["af"] = "@function.outer"       -- example: cak → change all function
+["if"] = "@function.inner"       -- example: cak → change inner function
+["al"] = "@loop.outer"           -- example: cak → change all loop
+["il"] = "@loop.inner"           -- example: cak → change inner loop
+["aa"] = "@parameter.outer"      -- example: cak → change all parameter
+["ia"] = "@parameter.inner"      -- example: cak → change inner parameter
+```
+Unlike vim/nvim, treesitter know exactly the kind of object under the cursor, so take advantage of these new text objects and move precisely like never before!
