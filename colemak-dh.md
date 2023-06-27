@@ -709,7 +709,7 @@ end
 -- aerial.nvimm ------------------------------------------------------------
 if is_available "aerial.nvim" then
   maps.n["<leader>l"] = icons.l
-  maps.n["<leader>lS"] =
+  maps.n["<leader>ls"] =
     { function() require("aerial").toggle() end, desc = "Toggle symbols tree" }
 end
 
@@ -1167,6 +1167,16 @@ if is_available "hop.nvim" then
     end,
     desc = "Hop to word",
   }
+  -- You can remove these mappings for the desired filetypes like this.
+  vim.api.nvim_create_autocmd("FileType", {
+    desc = "Delete hop mappings for the desired filetypes",
+    group = vim.api.nvim_create_augroup("hop", { clear = true }),
+    callback = function()
+      if vim.bo.filetype == 'qf' then -- quickfix
+        vim.api.nvim_buf_set_keymap(0, 'n', '<C-m>', '<C-m>', { silent = true })
+      end
+    end,
+  })
 end
 
 -- colemak-dh remaps (normal) ----------------------------------------------
