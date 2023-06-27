@@ -1,6 +1,7 @@
 Every time NormalNvim implements a new feature, we contribute to other open source projects. I want that every feature added to NormalNvim impacts possitively the whole vim and neovim community.
 
 
+* NormalNvim is the first neovim distro to ship with [its own compiler](https://github.com/Zeioth/compiler.nvim).
 * Code auto completion for comments for the 13 most used programming languages
 
     * typescript
@@ -30,3 +31,4 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 * Save as sudo
 * ENTER to teleport the cursor to any point of the visible screen.
 * Optional ColemakDH mappings.
+* STABLE and I mean, VERY stable. In fact stability is the main focus of the distro.
