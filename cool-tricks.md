@@ -72,7 +72,7 @@ It will generate a block similar to this
 ```
 
 ## New generation text objects
-You might be familiar with vim text objects. For example, `ciw` stands for `change inner word` and you can use it to replace the word under the cursor with your text very quick and easy. Learning these motions is essential to master vim. 
+You might be familiar with vim text objects. For example, `ciw` stands for `change inner word` and you can use it to replace the word under the cursor very quick and easy. Learning these motions is essential to master vim. 
 
 Well, apart of the default text objects vim has, we also support the new text objects treesitter has. You can check them here, or in `/plugins/3-dev-core.lua` searching for `treesitter`.
 
