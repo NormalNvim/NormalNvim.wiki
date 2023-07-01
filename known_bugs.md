@@ -1,1 +1,4 @@
-All known bugs have been solved and there are no known bugs at the moment.
+## Mouse support for the terminal
+This is a neovim bug. Currently there is no mouse support for the terminal. Using your mouse on the terminal will make it irresponsive until pressing `i` to enter on insert mode again.
+
+This is not the expected behavior, and it will be fixed as soon as it is fixed in neovim.
