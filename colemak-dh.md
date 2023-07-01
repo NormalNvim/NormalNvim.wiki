@@ -2,7 +2,9 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 
 ```lua
 -- nvim keybindings we don't want to share (colemak-dh).
--- note that "../utils/lsp.lua" will always prevail over "mappings.lua".
+-- DESCRIPTION:
+-- All mappings are defined here and on "../utils/lsp.lua".
+-- Note that "../utils/lsp.lua" will always prevail over "mappings.lua".
 
 --    Sections:
 --
@@ -17,7 +19,8 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 --       -> buffers/tabs                       [buffers]
 --       -> ui toggles                         [ui]
 --       -> shifted movement keys
---
+--       -> special cases
+
 --       ## Plugin bindings
 --       -> alpha-nvim
 --       -> comments.nvim
@@ -430,7 +433,7 @@ maps.n["<leader>up"] = { ui.toggle_paste, desc = "Toggle paste mode" }
 maps.n["<leader>us"] = { ui.toggle_spell, desc = "Toggle spellcheck" }
 maps.n["<leader>uS"] = { ui.toggle_conceal, desc = "Toggle conceal" }
 maps.n["<leader>ut"] = { ui.toggle_tabline, desc = "Toggle tabline" }
-maps.n["<leader>uu"] = { ui.toggle_url_match, desc = "Toggle URL highlight" }
+maps.n["<leader>uu"] = { ui.toggle_url_effect, desc = "Toggle URL highlight" }
 maps.n["<leader>uw"] = { ui.toggle_wrap, desc = "Toggle wrap" }
 maps.n["<leader>uy"] = { ui.toggle_syntax, desc = "Toggle syntax highlight" }
 maps.n["<leader>uh"] = { ui.toggle_foldcolumn, desc = "Toggle foldcolumn" }
@@ -474,6 +477,26 @@ maps.n["<S-PageUp>"] = {
   end,
   desc = "Page up exactly 20% of the total size of the buffer",
 }
+
+-- special cases -------------------------------------------------
+vim.api.nvim_create_autocmd("BufWinEnter", {
+  desc = "Make q close help, man, quickfix, dap floats",
+  group = vim.api.nvim_create_augroup("q_close_windows", { clear = true }),
+  callback = function(event)
+    local filetype =
+      vim.api.nvim_get_option_value("filetype", { buf = event.buf })
+    local buftype =
+      vim.api.nvim_get_option_value("buftype", { buf = event.buf })
+    if buftype == "nofile" or filetype == "help" then
+      vim.keymap.set(
+        "n",
+        "q",
+        "<cmd>close<cr>",
+        { buffer = event.buf, silent = true, nowait = true }
+      )
+    end
+  end,
+})
 
 -- -------------------------------------------------------------------------
 --
@@ -1253,9 +1276,9 @@ maps.x["O"]     = { "I", desc = "Insert (colemak-dh remap)" }
 maps.x["j"]     = { "s", desc = "Substitute (colemak-dh remap)" }
 maps.x["J"]     = { "S", desc = "Substitute (colemak-dh remap)" }
 
--- marker
-maps.x["w"]     = { "m", desc = "Marker (colemak-dh remap)" }
-maps.x["W"]     = { "M", desc = "Marker (colemak-dh remap)" }
+-- marker (Don't set this one on visual mode or it will mess the w motion)
+-- maps.x["w"]     = { "m", desc = "Marker (colemak-dh remap)" }
+-- maps.x["W"]     = { "M", desc = "Marker (colemak-dh remap)" }
 
 -- next word first char
 maps.x["b"]     = { "w", desc = "Next word first char (colemak-dh remap)" }
