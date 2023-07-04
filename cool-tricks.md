@@ -79,15 +79,15 @@ Well, apart of the default text objects vim has, we also support the new text ob
 ``` lua
 ["ak"] = "@block.outer"          -- example: cak → change all block
 ["ik"] = "@block.inner"          -- example: cik → change inner block
-["ac"] = "@class.outer"          -- example: cak → change all class
-["ic"] = "@class.inner"          -- example: cak → change inner class
-["a?"] = "@conditional.outer"    -- example: cak → change all condition
-["i?"] = "@conditional.inner"    -- example: cak → change inner condition
-["af"] = "@function.outer"       -- example: cak → change all function
-["if"] = "@function.inner"       -- example: cak → change inner function
-["al"] = "@loop.outer"           -- example: cak → change all loop
-["il"] = "@loop.inner"           -- example: cak → change inner loop
-["aa"] = "@parameter.outer"      -- example: cak → change all parameter
-["ia"] = "@parameter.inner"      -- example: cak → change inner parameter
+["ac"] = "@class.outer"          -- example: cac → change all class
+["ic"] = "@class.inner"          -- example: cic → change inner class
+["a?"] = "@conditional.outer"    -- example: ca? → change all condition
+["i?"] = "@conditional.inner"    -- example: ci? → change inner condition
+["af"] = "@function.outer"       -- example: caf → change all function
+["if"] = "@function.inner"       -- example: cif → change inner function
+["al"] = "@loop.outer"           -- example: cal → change all loop
+["il"] = "@loop.inner"           -- example: cil → change inner loop
+["aa"] = "@parameter.outer"      -- example: caa → change all argument
+["ia"] = "@parameter.inner"      -- example: cia → change inner argument
 ```
 Unlike vim/nvim, treesitter know exactly the kind of object under the cursor, so take advantage of these new text objects and move precisely like never before!
