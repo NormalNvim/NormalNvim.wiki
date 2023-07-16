@@ -1,9 +1,10 @@
 Copy paste this into the mappings file. These mappings are updated at the same time as the qwerty mappings, because I actually use colemak-dh myself. So rest assured.
 
 ```lua
--- nvim keybindings we don't want to share (colemak-dh).
+-- nvim keybindings (colemak-dh).
+--
 -- DESCRIPTION:
--- All mappings are defined here and on "../utils/lsp.lua".
+-- All mappings are defined here, and on "../utils/lsp.lua".
 -- Note that "../utils/lsp.lua" will always prevail over "mappings.lua".
 
 --    Sections:
