@@ -64,8 +64,7 @@ local utils = require "base.utils"
 local get_icon = utils.get_icon
 local is_available = utils.is_available
 local ui = require "base.utils.ui"
-
-local maps = { i = {}, n = {}, v = {}, x = {}, t = {} }
+local maps = require("base.utils").empty_map_table()
 
 -- -------------------------------------------------------------------------
 --
@@ -124,7 +123,11 @@ maps.n["<C-d>"] = { '"+y<esc>dd', desc = "Copy to clipboard and delete line" }
 maps.v["<C-d>"] = { '"+y<esc>dd', desc = "Copy to clipboard and delete line" }
 maps.n["<C-p>"] = { '"+p<esc>', desc = "Paste from cliboard" }
 
--- Make 'x' key not copy to clipboard when depeting a character.
+-- Make 'c' key not copy to clipboard when changing a character.
+maps.n["c"] = { '"_c', desc = "Change without yanking" }
+maps.n["C"] = { '"_C', desc = "Change without yanking" }
+
+-- Make 'x' key not copy to clipboard when deleting a character.
 maps.n["x"] = {
   -- Also let's allow 'x' key to delete blank lines in normal mode.
   function()
@@ -140,9 +143,9 @@ maps.n["x"] = {
       vim.api.nvim_feedkeys('"_x', "n", false)
     end
   end,
-  desc = "Delete character without yanking it.",
+  desc = "Delete character without yanking it",
 }
-maps.v["x"] = { '"_x', desc = "Delete all characters in line." }
+maps.v["x"] = { '"_x', desc = "Delete all characters in line" }
 
 -- Same for shifted X
 maps.n["X"] = {
@@ -160,9 +163,9 @@ maps.n["X"] = {
       vim.api.nvim_feedkeys('"_X', "n", false)
     end
   end,
-  desc = "Delete before character without yanking it.",
+  desc = "Delete before character without yanking it",
 }
-maps.v["X"] = { '"_X', desc = "Delete all characters in line." }
+maps.v["X"] = { '"_X', desc = "Delete all characters in line" }
 
 -- Override nvim default behavior so it doesn't auto-yank when pasting on visual mode.
 maps.v["p"] = { "P", desc = "Paste content you've previourly yanked" }
@@ -437,7 +440,7 @@ maps.n["<leader>uu"] = { ui.toggle_url_effect, desc = "Toggle URL highlight" }
 maps.n["<leader>uw"] = { ui.toggle_wrap, desc = "Toggle wrap" }
 maps.n["<leader>uy"] = { ui.toggle_syntax, desc = "Toggle syntax highlight" }
 maps.n["<leader>uh"] = { ui.toggle_foldcolumn, desc = "Toggle foldcolumn" }
-maps.n["<leader>ua"] = {
+maps.n["<leader>uA"] = {
   function()
     if vim.g.minianimate_disable then
       vim.g.minianimate_disable = false
@@ -483,11 +486,9 @@ vim.api.nvim_create_autocmd("BufWinEnter", {
   desc = "Make q close help, man, quickfix, dap floats",
   group = vim.api.nvim_create_augroup("q_close_windows", { clear = true }),
   callback = function(event)
-    local filetype =
-      vim.api.nvim_get_option_value("filetype", { buf = event.buf })
     local buftype =
       vim.api.nvim_get_option_value("buftype", { buf = event.buf })
-    if buftype == "nofile" or filetype == "help" then
+    if vim.tbl_contains({ "help", "nofile", "quickfix" }, buftype) then
       vim.keymap.set(
         "n",
         "q",
@@ -744,8 +745,14 @@ if is_available "telescope.nvim" then
     desc = "Git branches",
   }
   maps.n["<leader>gc"] = {
-    function() require("telescope.builtin").git_commits() end,
-    desc = "Git commits",
+    function()
+      require("telescope.builtin").git_commits()
+    end, desc = "Git commits (repository)"
+  }
+  maps.n["<leader>gC"] = {
+    function()
+      require("telescope.builtin").git_bcommits()
+    end, desc = "Git commits (current file)"
   }
   maps.n["<leader>gt"] = {
     function() require("telescope.builtin").git_status() end,
@@ -847,6 +854,10 @@ if is_available "telescope.nvim" then
   maps.n["<leader>fF"] = {
     function() require("telescope.builtin").live_grep() end,
     desc = "Find words in project (no hidden)",
+  }
+  maps.n["<leader>f/"] = {
+    function() require("telescope.builtin").current_buffer_fuzzy_find() end,
+    desc = "Find words in current buffer"
   }
 
   -- Some lsp keymappings are here because they depend on telescope
