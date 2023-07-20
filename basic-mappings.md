@@ -51,7 +51,7 @@ To resize a window press Ctrl + left/down/up/right arrow keys
 * To go to reference press gr
 * To go to help set your cursor over something and press gh
 * To go to man press gm → To close man press Space + c
-* To to go file set your cursor over a file path and press gf
+* To go to file set your cursor over a file path and press gf
 * To go to the next change press ctrl + o
 * To go to the previous change press ctrl + i
 
