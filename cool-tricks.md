@@ -91,3 +91,6 @@ Well, apart of the default text objects vim has, we also support the new text ob
 ["ia"] = "@parameter.inner"      -- example: cia → change inner argument
 ```
 Unlike vim/nvim, treesitter know exactly the kind of object under the cursor, so take advantage of these new text objects and move precisely like never before!
+
+## Session management
+To save/load sessions use `<Space> + S`
