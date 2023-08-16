@@ -941,22 +941,25 @@ if is_available "telescope.nvim" then
   end
 
   -- extra - compiler
-  if is_available "compiler.nvim" and
-     is_available "overseer.nvim"  then
+  if is_available "compiler.nvim" and is_available "overseer.nvim" then
     maps.n["<leader>lc"] = {
-      function() vim.cmd("CompilerOpen") end,
+      function() vim.cmd "CompilerOpen" end,
       desc = "Open compiler",
     }
     maps.n["<leader>lC"] = {
-      function() vim.cmd("CompilerToggleResults") end,
+      function() vim.cmd "CompilerToggleResults" end,
       desc = "Toggle compiler results",
     }
     maps.n["<F6>"] = {
-      function() vim.cmd("CompilerOpen") end,
+      function() vim.cmd "CompilerOpen" end,
       desc = "Open compiler",
     }
     maps.n["<S-F6>"] = {
-      function() vim.cmd("CompilerToggleResults") end,
+      function() vim.cmd "CompilerRedo" end,
+      desc = "Open compiler",
+    }
+    maps.n["<S-F7>"] = {
+      function() vim.cmd "CompilerToggleResults" end,
       desc = "Toggle compiler resume",
     }
   end
@@ -993,16 +996,24 @@ maps.t["<C-l>"] =
   { "<cmd>wincmd l<cr>", desc = "Terminal right window navigation" }
 
 -- dap.nvim [debugger] -----------------------------------------------------
+-- Depending your terminal some F keys may not work. To fix it:
+-- modified function keys found with `showkey -a` in the terminal to get key code
+-- run `nvim -V3log +quit` and search through the "Terminal info" in the `log` file for the correct keyname
 if is_available "nvim-dap" then
   maps.n["<leader>d"] = icons.d
   maps.x["<leader>d"] = icons.d
-  -- modified function keys found with `showkey -a` in the terminal to get key code
-  -- run `nvim -V3log +quit` and search through the "Terminal info" in the `log` file for the correct keyname
-  maps.n["<F5>"] =
-    { function() require("dap").continue() end, desc = "Debugger: Start" }
-  maps.n["<F17>"] =
-    { function() require("dap").terminate() end, desc = "Debugger: Stop" } -- Shift+F5
-  maps.n["<F21>"] = {
+
+  -- F keys
+  maps.n["<F5>"] = { function()
+    require("dap").continue()
+  end, desc = "Debugger: Start" }
+  maps.n["<S-F5>"] =
+    { function() require("dap").terminate() end, desc = "Debugger: Stop" }
+  maps.n["<C-F5>"] = {
+    function() require("dap").restart_frame() end, desc = "Debugger: Restart" }
+  maps.n["<F9>"] = {
+    function() require("dap").toggle_breakpoint() end, desc = "Debugger: Toggle Breakpoint" }
+  maps.n["<S-F9>"] = {
     function()
       vim.ui.input({ prompt = "Condition: " }, function(condition)
         if condition then require("dap").set_breakpoint(condition) end
@@ -1010,22 +1021,16 @@ if is_available "nvim-dap" then
     end,
     desc = "Debugger: Conditional Breakpoint",
   }
-  maps.n["<F29>"] = {
-    function() require("dap").restart_frame() end,
-    desc = "Debugger: Restart",
-  } -- Control+F5
-  maps.n["<F4"] =
-    { function() require("dap").pause() end, desc = "Debugger: Pause" }
-  maps.n["<F9>"] = {
-    function() require("dap").toggle_breakpoint() end,
-    desc = "Debugger: Toggle Breakpoint",
-  }
   maps.n["<F10>"] =
     { function() require("dap").step_over() end, desc = "Debugger: Step Over" }
+  maps.n["<S-F10>"] =
+    { function() require("dap").step_back() end, desc = "Debugger: Step Back" }
   maps.n["<F11>"] =
     { function() require("dap").step_into() end, desc = "Debugger: Step Into" }
-  maps.n["<F23>"] =
-    { function() require("dap").step_out() end, desc = "Debugger: Step Out" } -- Shift+F11
+  maps.n["<S-11>"] =
+    { function() require("dap").step_out() end, desc = "Debugger: Step Out" }
+
+  -- Space + d
   maps.n["<leader>db"] = {
     function() require("dap").toggle_breakpoint() end,
     desc = "Toggle Breakpoint (F9)",
@@ -1044,10 +1049,12 @@ if is_available "nvim-dap" then
     end,
     desc = "Conditional Breakpoint (S-F9)",
   }
-  maps.n["<leader>di"] =
-    { function() require("dap").step_into() end, desc = "Step Into (F11)" }
   maps.n["<leader>do"] =
     { function() require("dap").step_over() end, desc = "Step Over (F10)" }
+  maps.n["<leader>do"] =
+    { function() require("dap").step_back() end, desc = "Step Back (S-F10)" }
+  maps.n["<leader>db"] =
+    { function() require("dap").step_into() end, desc = "Step Into (F11)" }
   maps.n["<leader>dO"] =
     { function() require("dap").step_out() end, desc = "Step Out (S-F11)" }
   maps.n["<leader>dq"] =
@@ -1057,7 +1064,7 @@ if is_available "nvim-dap" then
     desc = "Terminate Session (S-F5)",
   }
   maps.n["<leader>dp"] =
-    { function() require("dap").pause() end, desc = "Pause (F4)" }
+    { function() require("dap").pause() end, desc = "Pause" }
   maps.n["<leader>dr"] =
     { function() require("dap").restart_frame() end, desc = "Restart (C-F5)" }
   maps.n["<leader>dR"] =
@@ -1105,6 +1112,14 @@ if is_available "neotest" then
   maps.n["<leader>Td"] = {
     function() require("neotest").run.run { strategy = "dap" } end,
     desc = "Unit in debugger",
+  }
+  maps.n["<leader>Tt"] = {
+    function() require("neotest").summary.toggle() end,
+    desc = "Toggle neotest summary",
+  }
+  maps.n["<leader>TT"] = {
+    function() require("neotest").output_panel.toggle() end,
+    desc = "Toggle output panel",
   }
 end
 
@@ -1160,7 +1175,7 @@ end
 
 -- code docmentation [docs] -------------------------------------------------
 
-if is_available "markdown-preview.nivm" or is_available "markmap.nvim" then
+if is_available "markdown-preview.nivm" or is_available "markmap.nvim" or is_available "dooku.nvim" then
   maps.n["<leader>D"] = icons.dc
 
   -- Markdown preview
@@ -1178,18 +1193,19 @@ if is_available "markdown-preview.nivm" or is_available "markmap.nvim" then
       desc = "Markmap",
     }
   end
+
+  if is_available "dooku.nvim" then
+    maps.n["<leader>Dd"] = {
+      function() vim.cmd ":DookuGenerate" end,
+      desc = "Open documentation",
+    }
+  end
 end
 
--- dooku.nvim → Enable it once ported to lua
--- if is_available "markmap.nvim" then
---   maps.n["<leader>Dm"] = {
---     function() vim.cmd ":MarkmapOpen" end,
---     desc = "Markdown mental map",
---   }
--- end
+
 
 -- [neural] -----------------------------------------------------------------
-if is_available "neural" then
+if is_available "neural" or is_available "copilot" then
   maps.n["<leader>a"] = {
     function() require("neural").prompt() end,
     desc = "Ask chatgpt",
