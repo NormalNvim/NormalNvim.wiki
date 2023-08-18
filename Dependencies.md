@@ -22,8 +22,8 @@ If you are on `arch linux`, you can just copy paste this on the terminal
 paru -S ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit
 ```
 
-#### Ubuntu / Windows WSL
-If you are on `Ubuntu`/`Windows WSL`, you can just copy paste this on the terminal
+#### Ubuntu / Windows WLS
+If you are on `Ubuntu`/`Windows WLS`, you can just copy paste this on the terminal
 
 ```sh
 sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && dotnet tool install --global nunit
