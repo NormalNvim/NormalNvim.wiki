@@ -60,5 +60,5 @@ Inside neovim press `:` to enter a command, and copy paste
 
 This enable all neovim motions and verbs.
 
-## Required compiler packages
+## Compiler dependencies
 To use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim), you will need its dependencies too. [Check here](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies)
