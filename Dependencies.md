@@ -17,21 +17,21 @@ nunit         # Necessary for neotest-dotnet (installed as dotnet tool install -
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit
+paru -S ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit typedoc jdoc && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Ubuntu / Windows WLS
 If you are on `Ubuntu`/`Windows WLS`, you can just copy paste this on the terminal
 
 ```sh
-sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && dotnet tool install --global nunit
+sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && dotnet tool install --global nunit && mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm rustc golang-go python ruby perl lua5.3 make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### MacOS
 If you are on `MacOS`, you can just copy paste this on the terminal
 
 ```sh
-brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest && brew install --cask dotnet-sdk && dotnet tool install --global nunit
+brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk && dotnet tool install --global nunit && brew install mingw-w64 dotnet mono openjdk rust go nasm pyinstaller python perl lua make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Termux
@@ -39,7 +39,7 @@ If you are on `Termux`, you can just copy paste this on the terminal
 
 ```sh
 # Note: dotnet is not available yet on termux, see: https://github.com/termux/termux-packages/issues/516
-pkg install ranger pynvim ripgrep yarn rust && pip install pytest && yarn add global jest && cargo install git-delta grcov
+pkg install -y ranger pynvim ripgrep yarn rust && pip install pytest && yarn add global jest typedoc jdoc && cargo install git-delta grcov && apk install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm nuitka pyinstaller python ruby perl lua make doxygen && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 
@@ -61,6 +61,3 @@ Inside neovim press `:` to enter a command, and copy paste
 ```
 
 This enable all neovim motions and verbs.
-
-## Compiler dependencies
-To use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim), you will need its dependencies too. [Check here](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies)
