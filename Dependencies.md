@@ -61,4 +61,4 @@ Inside neovim press `:` to enter a command, and copy paste
 :TSInstall all
 ```
 
-This enable all neovim motions and verbs.
+This enable the new neovim motions and verbs.
