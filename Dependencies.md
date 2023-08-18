@@ -23,20 +23,22 @@ paru -S  ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn
 
 ## Mason packages
 
-Inside neovim press `:` to enter a command, and copy paste the next to install `LSP`, `formatters`, `linters`, and `debuggers` for the 13 most common programming languages. 
+Inside neovim press `:` to enter a command, and copy paste this
 
 ```
 :MasonInstall lua-language-server debugpy prettierd eslint-lsp css-lsp asm-lsp netcoredbg json-lsp codelldb firefox-debug-adapter rust-analyzer clangd csharp-language-server bash-language-server python-lsp-server semgrep jdtls ruby-lsp taplo ktlint yaml-language-server neocmakelsp angular-language-server ansible-language-server dockerfile-language-server docker-compose-language-service helm-ls custom-elements-languageserver fsautocomplete perlnavigator kotlin-language-server svelte-language-server phpactor stylua csharpier bash-debug-adapter java-debug-adapter asmfmt java-test google-java-format dart-debug-adapter golangci-lint gofumpt golangci-lint-langserver kotlin-debug-adapter rubocop beautysh shellcheck gersemi cmakelint eslint_d markuplint php-cs-fixer phpcs delve
 ```
-The download is `2GB. Expect it to take a while.
+This enables `LSP`, `formatters`, `linters`, and `debuggers` for the 13 most common programming languages. The download is `2GB. Expect it to take a while.
 
 ## Treesitter parsers
 
-Inside neovim press `:` to enter a command, and copy paste the next to unlock all the new neovim motions and verbs.
+Inside neovim press `:` to enter a command, and copy paste
 
 ```
 :TSInstall all
 ```
 
+This enable all neovim motions and verbs.
+
 ## Required compiler packages
-To use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim), you will neeed its depedencies too. [Check here](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies)
+To use [compiler.nvim](https://github.com/Zeioth/Compiler.nvim), you will need its dependencies too. [Check here](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies)
