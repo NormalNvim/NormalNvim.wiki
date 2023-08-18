@@ -1,4 +1,4 @@
-Here you have a list of all included plugins.
+A list of all plugins included in NormalNivm.
 
 
 ## Behaviors
