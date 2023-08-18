@@ -1,5 +1,3 @@
-## System dependencies
-
 ```sh
 ranger        # Necessary for Rnvimr.
 pynvim        # Necessary for Rnvimr.
