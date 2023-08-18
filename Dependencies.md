@@ -1,5 +1,5 @@
 ## System dependencies
-If you miss a dependency it won't cause any error, but it will disable the feature.
+
 ```sh
 ranger        # Necessary for Rnvimr.
 pynvim        # Necessary for Rnvimr.
