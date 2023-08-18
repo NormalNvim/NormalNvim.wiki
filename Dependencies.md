@@ -21,6 +21,27 @@ If you are on arch linux, you can just copy paste this on the terminal
 paru -S  ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit
 ```
 
+If you are on Ubuntu/WSL, you can just copy paste this on the terminal
+
+```
+sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh
+```
+
+If you are on MacOS, you can just copy paste this on the terminal
+
+```
+brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest && brew install --cask dotnet-sdk
+```
+
+If you are on termux, you can just copy paste this on the terminal
+
+```
+pkg install ranger pynvim ripgrep yarn rust && pip install pytest && yarn add global jest && cargo install git-delta grcov
+
+# Dotnet is not available yet on termux, see: https://github.com/termux/termux-packages/issues/516
+```
+
+
 ## Mason packages
 
 Inside neovim press `:` to enter a command, and copy paste this
