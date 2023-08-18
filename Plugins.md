@@ -1,0 +1,124 @@
+Here you have a list of all included plugins.
+
+
+## Behaviors
+
+```lua
+-- Core behaviors
+-- Things that add new behaviors.
+
+--       -> ranger file browser    [ranger]
+--       -> project.nvim           [project search + auto cd]
+--       -> trim.nvim              [auto trim spaces]
+--       -> stickybuf.nvim         [lock special buffers]
+--       -> telescope-undo.nvim    [undo history]
+--       -> nvim-window-picker     [select buffer with a letter]
+--       -> smart-splits           [move and resize buffers]
+--       -> better-scape.nvim      [esc]
+--       -> toggleterm.nvim        [term]
+--       -> session-manager        [session]
+--       -> spectre.nvim           [search and replace in project]
+--       -> neotree file browser   [neotree]
+--       -> nvim-ufo               [folding mod]
+--       -> nvim-neoclip           [nvim clipboard]
+--       -> zen.nvim               [distraction free mode]
+--       -> suda.vim               [write as sudo]
+--       -> vim-matchup            [Improved % motion]
+--       -> hop.nvim               [go to word visually]
+--       -> nvim-autopairs         [auto close brackets]
+```
+
+## UI
+```lua
+-- User interface
+-- Things that make the GUI better.
+
+--    Sections:
+--       -> astrotheme                  [theme]
+--       -> tokyonight                  [theme]
+--       -> alpha-nvim                  [greeter]
+--       -> nvim-notify                 [notifications]
+--       -> indent-blankline.nvim       [guides]
+--       -> heirline                    [statusbar]
+--       -> telescope                   [search]
+--       -> telescope-fzf-native.nvim   [search backend]
+--       -> smart-splits                [window-dimming]
+--       -> dressing.nvim               [better ui elements]
+--       -> nvim-web-devicons           [icons | ui]
+--       -> lspkind.nvim                [icons | lsp]
+--       -> nvim-scrollbar              [scrollbar]
+--       -> mini.animate                [animations]
+--       -> highlight-undo              [highlights]
+--       -> which-key                   [on-screen keybinding]
+```
+
+## Dev core
+```lua
+-- Dev core
+-- Things that are just there.
+
+--    Sections:
+--       ## TREE SITTER
+--       -> nvim-treesitter                [syntax highlight]
+--       -> nvim-ts-autotag                [treesitter understand html tags]
+--       -> nvim-ts-context-commentstring  [treesitter comments]
+--       -> nvim-colorizer                 [hex colors]
+
+--       ## LSP
+--       -> SchemaStore.nvim               [lsp schema manager]
+--       -> mason.nvim                     [lsp package manager]
+--       -> nvim-lspconfig                 [lsp config]
+--       -> null-ls                        [code formatting]
+
+--       ## AUTO COMPLETON
+--       -> nvim-cmp                       [auto completion engine]
+--       -> cmp-nvim-buffer                [auto completion buffer]
+--       -> cmp-nvim-path                  [auto completion path]
+--       -> cmp-nvim-lsp                   [auto completion lsp]
+--       -> cmp-luasnip                    [auto completion snippets]
+```
+
+## Dev
+```lua
+-- Dev
+-- Things you actively use for coding.
+
+--    Sections:
+--       ## COMMENTS
+--       -> comment.nvim                   [comment with a key]
+
+--       ## SNIPPETS
+--       -> luasnip                        [snippet engine]
+--       -> friendly-snippets              [snippet templates]
+
+--       ## GIT
+--       -> gitsigns.nvim                  [git hunks]
+--       -> fugitive.vim                   [git commands]
+
+--       ## ANALYZER
+--       -> aerial.nvim                    [symbols tree]
+
+--       ## CODE DOCUMENTATION
+--       -> dooku.nivm                     [html doc generator]
+--       -> markdown-preview.nvim          [markdown previewer]
+--       -> markmap.nvim                   [markdown mindmap]
+
+--       ## ARTIFICIAL INTELLIGENCE
+--       -> neural                         [chatgpt code generator]
+--       -> copilot                        [github code suggestions]
+--       -> guess-indent                   [guess-indent]
+
+--       ## COMPILER
+--       -> compiler.nvim                  [compiler]
+--       -> overseer.nvim                  [task runner]
+
+--       ## DEBUGGER
+--       -> nvim-dap                       [debugger]
+
+--       ## TESTING
+--       -> neotest.nvim                   [unit testing]
+--       -> nvim-coverage                  [code coverage]
+
+--       ## NOT INSTALLED
+--       -> distant.nvim                   [ssh to edit in a remote machine]
+```
