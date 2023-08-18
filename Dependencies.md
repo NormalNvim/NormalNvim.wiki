@@ -36,9 +36,10 @@ brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo in
 If you are on `Termux`, you can just copy paste this on the terminal
 
 ```sh
+# Note: dotnet is not available yet on termux, see: https://github.com/termux/termux-packages/issues/516
 pkg install ranger pynvim ripgrep yarn rust && pip install pytest && yarn add global jest && cargo install git-delta grcov
 
-# Dotnet is not available yet on termux, see: https://github.com/termux/termux-packages/issues/516
+
 ```
 
 
