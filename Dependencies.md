@@ -11,8 +11,13 @@ grcov         # Necessary for test coverage.
 jest          # Necessary for neotest-jest (installed as yarn global add jest).
 pytest        # Necessary for neotest-python
 cargo-nextest # Nesessary for neotest-rust (installed as cargo install cargo-nextest)
+dotnet-sdk    # Necessary for neotest-dotnet
 nunit         # Necessary for neotest-dotnet (installed as dotnet tool install --global nunit)
 ```
+
+If you are on arch linux, you can just copy paste this on the terminal
+
+paru -S  ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit
 
 ## Mason packages
 
