@@ -18,7 +18,7 @@ nunit         # Necessary for neotest-dotnet (installed as dotnet tool install -
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S  ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit
+paru -S ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit
 ```
 
 If you are on `Ubuntu`/`WSL`, you can just copy paste this on the terminal
