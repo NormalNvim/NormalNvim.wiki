@@ -2,7 +2,7 @@ Here you have a list of all included plugins.
 
 
 ## Behaviors
-
+See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base-behaviors.lua)
 ```lua
 -- Core behaviors
 -- Things that add new behaviors.
@@ -29,6 +29,7 @@ Here you have a list of all included plugins.
 ```
 
 ## UI
+See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/2-ui.lua)
 ```lua
 -- User interface
 -- Things that make the GUI better.
@@ -53,6 +54,7 @@ Here you have a list of all included plugins.
 ```
 
 ## Dev core
+See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-core.lua)
 ```lua
 -- Dev core
 -- Things that are just there.
@@ -79,6 +81,7 @@ Here you have a list of all included plugins.
 ```
 
 ## Dev
+See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/4-dev.lua)
 ```lua
 -- Dev
 -- Things you actively use for coding.
