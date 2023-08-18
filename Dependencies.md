@@ -12,6 +12,7 @@ cargo-nextest # Nesessary for neotest-rust (installed as cargo install cargo-nex
 dotnet-sdk    # Necessary for neotest-dotnet
 nunit         # Necessary for neotest-dotnet (installed as dotnet tool install --global nunit)
 ```
+The next installation commands include all this + [compiler.nvim dependencies](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies) + [dooku.nvim dependencies](https://github.com/Zeioth/dooku.nvim#required-dependencies).
 
 #### Arch linux
 If you are on `arch linux`, you can just copy paste this on the terminal
