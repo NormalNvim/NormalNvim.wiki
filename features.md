@@ -61,3 +61,6 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "typescript" ✅ All good
 "yaml"       ✅ All good, but errors on save cuz lsp
 ```
+
+Currently, we use semgrep for formatting. This shows an alert when opening files due to semgrep showing an error when there is no config file even though it works correctly out of the box. Either semgrep change the error message for an info so null-ls don't show it, or null-ls itself manages it, which is gonna be impossible now that has been abandoned: https://github.com/returntocorp/semgrep/issues/8497
+https://github.com/returntocorp/semgrep/issues/8497
