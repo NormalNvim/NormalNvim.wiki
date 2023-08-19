@@ -32,3 +32,32 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 * ENTER to teleport the cursor to any point of the visible screen.
 * Optional ColemakDH mappings.
 * STABLE and I mean, VERY stable. In fact stability is the main focus of the distro.
+
+## Mason configs for
+
+```
+"asm"       ✅ Formatter works but there is no linter.
+"bash"      ✅ All good
+"comment"   ✅ All good
+"c"         ✅ All good
+"cpp"       ✅ All good
+"cs"        ✅ All good, but only works for dotnet projects.
+"css"       ✅ All god
+"cmake"     ✅ All good
+"go"        ✅ All good
+"html"      ✅ All good
+"java"      ✅ All good
+"json/jsonc" ✅ All good
+"lua"       ✅ All good
+"make"      🔴 No parsers available
+"markdown"  ✅ Formatter OK, but we don't want syntax highling by default.
+"perl"      ✅ For perl only LSP is available
+"python"    ✅ All good
+"php"       ✅ All good
+"ruby"      ✅ All good
+"rust"      ✅ All good
+"scss"      ✅ All good
+"toml"      ✅ All good
+"typescript" ✅ All good
+"yaml"       ✅ All good, but errors on save cuz lsp
+```
