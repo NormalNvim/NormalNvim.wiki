@@ -81,6 +81,7 @@ local icons = {
   u = { desc = get_icon("Window", 1, true) .. "UI" },
   b = { desc = get_icon("Tab", 1, true) .. "Buffers" },
   bs = { desc = get_icon("Sort", 1, true) .. "Sort Buffers" },
+  c = { desc = get_icon("Run", 1, true) .. "Compiler" },
   d = { desc = get_icon("Debugger", 1, true) .. "Debugger" },
   tt = { desc = get_icon("Test", 1, true) .. "Test" },
   dc = { desc = get_icon("Docs", 1, true) .. "Docs" },
@@ -744,7 +745,7 @@ end
 -- aerial.nvimm ------------------------------------------------------------
 if is_available "aerial.nvim" then
   maps.n["<leader>l"] = icons.l
-  maps.n["<leader>ls"] =
+  maps.n["<leader>lt"] =
     { function() require("aerial").toggle() end, desc = "Toggle symbols tree" }
 end
 
@@ -786,6 +787,7 @@ if is_available "telescope.nvim" then
         prompt_title = "Config Files",
         search_dirs = search_dirs,
         cwd = cwd,
+        follow = true,
       } -- call telescope
     end,
     desc = "Find nvim config files",
@@ -873,7 +875,7 @@ if is_available "telescope.nvim" then
 
   -- Some lsp keymappings are here because they depend on telescope
   maps.n["<leader>l"] = icons.l
-  maps.n["<leader>lt"] = {
+  maps.n["<leader>ls"] = {
     function()
       local aerial_avail, _ = pcall(require, "aerial")
       if aerial_avail then
@@ -882,7 +884,18 @@ if is_available "telescope.nvim" then
         require("telescope.builtin").lsp_document_symbols()
       end
     end,
-    desc = "Search symbols",
+    desc = "Search symbol in buffer", -- Useful to find every time a variable is assigned.
+  }
+  maps.n["gs"] = {
+    function()
+      local aerial_avail, _ = pcall(require, "aerial")
+      if aerial_avail then
+        require("telescope").extensions.aerial.aerial()
+      else
+        require("telescope.builtin").lsp_document_symbols()
+      end
+    end,
+    desc = "Search symbol in buffer", -- Useful to find every time a variable is assigned.
   }
 
   -- extra - project.nvim
@@ -942,11 +955,16 @@ if is_available "telescope.nvim" then
 
   -- extra - compiler
   if is_available "compiler.nvim" and is_available "overseer.nvim" then
-    maps.n["<leader>lc"] = {
+    maps.n["<leader>m"] = icons.c
+    maps.n["<leader>mm"] = {
       function() vim.cmd "CompilerOpen" end,
       desc = "Open compiler",
     }
-    maps.n["<leader>lC"] = {
+    maps.n["<leader>mr"] = {
+      function() vim.cmd "CompilerRedo" end,
+      desc = "Compiler redo",
+    }
+    maps.n["<leader>mt"] = {
       function() vim.cmd "CompilerToggleResults" end,
       desc = "Toggle compiler results",
     }
@@ -956,7 +974,7 @@ if is_available "telescope.nvim" then
     }
     maps.n["<S-F6>"] = {
       function() vim.cmd "CompilerRedo" end,
-      desc = "Open compiler",
+      desc = "Compiler redo",
     }
     maps.n["<S-F7>"] = {
       function() vim.cmd "CompilerToggleResults" end,
@@ -1076,7 +1094,7 @@ if is_available "nvim-dap" then
     maps.n["<leader>dE"] = {
       function()
         vim.ui.input({ prompt = "Expression: " }, function(expr)
-          if expr then require("dapui").eval(expr) end
+          if expr then require("dapui").eval(expr, { enter = true }) end
         end)
       end,
       desc = "Evaluate Input",
