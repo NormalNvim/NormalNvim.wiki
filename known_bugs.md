@@ -4,4 +4,8 @@ This is a neovim bug. Currently there is no mouse support for the terminal. Usin
 You can check for workarounds in the meantime on the [toggleterm wiki](https://github.com/akinsho/toggleterm.nvim/wiki/Mouse-support).
 
 ## Semgrep shows an error alert
-Currently, we use semgrep for formatting. There is a bug where it is showing an alert when there is no config file even though it works correctly out of the box. Either semgrep change the error message for a info, so null-ls don't show it, or null-ls itself manages it, which is gonna be impossible now that has been abandoned: https://github.com/returntocorp/semgrep/issues/8497
+Currently, we use semgrep for formatting. There is a bug where it is showing an alert when there is no semgrep config file defined, even though it works correctly. 
+
+You can fix this annoying message by pasting [this](https://github.com/returntocorp/semgrep/blob/develop/semgrep.yml) at the end of `~/.semgrep/settings.yml`, or wathever your default semgrep settings location is.
+
+If in the future either [semgrep change the error message to info level](https://github.com/returntocorp/semgrep/issues/8497), so null-ls don't show it, or null-ls itself manages it (which is gonna be impossible now that the plugin has been archived): 
