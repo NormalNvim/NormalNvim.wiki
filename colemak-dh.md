@@ -138,7 +138,7 @@ maps.n["x"] = {
     if vim.fn.col "." == 1 then
       local line = vim.fn.getline "."
       if line:match "^%s*$" then
-        vim.api.nvim_feedkeys("dd", "n", false)
+        vim.api.nvim_feedkeys('"_dd', "n", false)
         vim.api.nvim_feedkeys("$", "n", false)
       else
         vim.api.nvim_feedkeys('"_x', "n", false)
@@ -158,7 +158,7 @@ maps.n["X"] = {
     if vim.fn.col "." == 1 then
       local line = vim.fn.getline "."
       if line:match "^%s*$" then
-        vim.api.nvim_feedkeys("dd", "n", false)
+        vim.api.nvim_feedkeys('"_dd', "n", false)
         vim.api.nvim_feedkeys("$", "n", false)
       else
         vim.api.nvim_feedkeys('"_X', "n", false)
