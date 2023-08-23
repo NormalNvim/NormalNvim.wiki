@@ -1,18 +1,19 @@
 You can check if you have all the required dependencies with the command `:checkhealth base`
 
 ```sh
-ranger        # Necessary for Rnvimr.
-pynvim        # Necessary for Rnvimr.
-yarn          # Necessary for Markmap.
-rustup        # Necessary for any dependency that requires rust.
-ripgrep       # Necessary for Spectre.
-delta         # Necessary for telescope-undo.
-grcov         # Necessary for test coverage.
-jest          # Necessary for neotest-jest (installed as yarn global add jest).
-pytest        # Necessary for neotest-python
-cargo-nextest # Nesessary for neotest-rust (installed as cargo install cargo-nextest)
-dotnet-sdk    # Necessary for neotest-dotnet
-nunit         # Necessary for neotest-dotnet (installed per project in dotnet C# with 'dotnet add package NUnit NUnit3TestAdapter')
+ranger         # Necessary for Rnvimr.
+pynvim         # Necessary for Rnvimr.
+yarn           # Necessary for Markmap.
+rustup         # Necessary for any dependency that requires rust.
+ripgrep        # Necessary for Spectre.
+delta          # Necessary for telescope-undo.
+grcov          # Necessary for test coverage.
+jest           # Necessary for neotest-jest (installed as yarn global add jest).
+pytest         # Necessary for neotest-python
+cargo-nextest  # Nesessary for neotest-rust (installed as cargo install cargo-nextest)
+dotnet-sdk     # Necessary for neotest-dotnet
+dotnet-runtime # Necessary for neotest-dotnet
+nunit          # Necessary for neotest-dotnet (installed per project in dotnet C# with 'dotnet add package NUnit NUnit3TestAdapter')
 ```
 The next installation commands include all this + [compiler.nvim dependencies](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies) + [dooku.nvim dependencies](https://github.com/Zeioth/dooku.nvim#required-dependencies).
 
