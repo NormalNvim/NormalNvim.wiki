@@ -4,7 +4,7 @@ You can check if you have all the required dependencies with the command `:check
 ranger         # Necessary for Rnvimr.
 pynvim         # Necessary for Rnvimr.
 yarn           # Necessary for Markmap.
-rustup         # Necessary for any dependency that requires rust.
+rust           # Necessary for any dependency that requires rust.
 ripgrep        # Necessary for Spectre.
 delta          # Necessary for telescope-undo.
 grcov          # Necessary for test coverage.
@@ -21,7 +21,7 @@ The next installation commands include all this + [compiler.nvim dependencies](h
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest typedoc jdoc && cargo install cargo-nextest && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
+paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest typedoc jdoc && cargo install cargo-nextest && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Ubuntu / Windows WLS
