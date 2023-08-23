@@ -1,3 +1,5 @@
+You can check if you have all the required dependencies with the command `:checkhealth base`
+
 ```sh
 ranger        # Necessary for Rnvimr.
 pynvim        # Necessary for Rnvimr.
@@ -10,7 +12,7 @@ jest          # Necessary for neotest-jest (installed as yarn global add jest).
 pytest        # Necessary for neotest-python
 cargo-nextest # Nesessary for neotest-rust (installed as cargo install cargo-nextest)
 dotnet-sdk    # Necessary for neotest-dotnet
-nunit         # Necessary for neotest-dotnet (installed as dotnet tool install --global nunit)
+nunit         # Necessary for neotest-dotnet (installed in your C# project like `dotnet add package NUnit NUnit3TestAdapter`)
 ```
 The next installation commands include all this + [compiler.nvim dependencies](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies) + [dooku.nvim dependencies](https://github.com/Zeioth/dooku.nvim#required-dependencies).
 
@@ -18,21 +20,21 @@ The next installation commands include all this + [compiler.nvim dependencies](h
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit typedoc jdoc && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
+paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest typedoc jdoc && cargo install cargo-nextest && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Ubuntu / Windows WLS
 If you are on `Ubuntu`/`Windows WLS`, you can just copy paste this on the terminal
 
 ```sh
-sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && dotnet tool install --global nunit && mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm rustc golang-go python ruby perl lua5.3 make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
+sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm rustc golang-go python ruby perl lua5.3 make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### MacOS
 If you are on `MacOS`, you can just copy paste this on the terminal
 
 ```sh
-brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk && dotnet tool install --global nunit && brew install mingw-w64 dotnet mono openjdk rust go nasm pyinstaller python perl lua make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
+brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk && brew install mingw-w64 dotnet mono openjdk rust go nasm pyinstaller python perl lua make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Termux
