@@ -18,7 +18,7 @@ The next installation commands include all this + [compiler.nvim dependencies](h
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S ranger pynvim ripgrep delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit typedoc jdoc && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
+paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest && cargo install cargo-nextest && dotnet tool install --global nunit typedoc jdoc && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk rust go nasm nuitka pyinstaller python ruby perl lua doxygen go && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Ubuntu / Windows WLS
