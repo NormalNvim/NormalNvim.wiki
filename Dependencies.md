@@ -2,7 +2,7 @@
 ranger        # Necessary for Rnvimr.
 pynvim        # Necessary for Rnvimr.
 yarn          # Necessary for Markmap.
-rustup        # Necessary for neotest-rust
+rustup        # Necessary for any dependency that requires rust.
 ripgrep       # Necessary for Spectre.
 delta         # Necessary for telescope-undo.
 grcov         # Necessary for test coverage.
