@@ -56,7 +56,6 @@ Inside neovim press `:` to enter a command, and copy paste this
 ```
 This enables `LSP`, `formatters`, `linters`, and `debuggers` for the 13 most common programming languages. The download is `2GB`. Expect it to take a while.
 
-**Note:** Don't worry if `:LSPInfo` don't show a formatter enabled for all languages. `null-ls` can format most languages without installing a mason adapter. Because of this, we only install the necessary formatters.
 ## Treesitter parsers
 
 Inside neovim press `:` to enter a command, and copy paste
@@ -67,4 +66,6 @@ Inside neovim press `:` to enter a command, and copy paste
 
 This enable the new neovim motions and verbs.
 
-## Notes
+## Tell me more
+
+* Don't worry if `:LSPInfo` don't show a formatter enabled for all languages. `null-ls` can format most languages without installing a mason adapter. Because of this, we only install the necessary formatters.
