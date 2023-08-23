@@ -1,13 +1,13 @@
 ```sh
 ranger        # Necessary for Rnvimr.
 pynvim        # Necessary for Rnvimr.
-ripgrep       # Necessary for Spectre.
 yarn          # Necessary for Markmap.
+rustup        # Necessary for neotest-rust
+ripgrep       # Necessary for Spectre.
 delta         # Necessary for telescope-undo.
 grcov         # Necessary for test coverage.
 jest          # Necessary for neotest-jest (installed as yarn global add jest).
 pytest        # Necessary for neotest-python
-rustup        # Necessary for neotest-rust
 cargo-nextest # Nesessary for neotest-rust (installed as cargo install cargo-nextest)
 dotnet-sdk    # Necessary for neotest-dotnet
 nunit         # Necessary for neotest-dotnet (installed as dotnet tool install --global nunit)
