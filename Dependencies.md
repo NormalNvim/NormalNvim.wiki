@@ -12,7 +12,7 @@ jest          # Necessary for neotest-jest (installed as yarn global add jest).
 pytest        # Necessary for neotest-python
 cargo-nextest # Nesessary for neotest-rust (installed as cargo install cargo-nextest)
 dotnet-sdk    # Necessary for neotest-dotnet
-nunit         # Necessary for neotest-dotnet (installed in your C# project like `dotnet add package NUnit NUnit3TestAdapter`)
+nunit         # Necessary for neotest-dotnet (installed per project in dotnet C# with `dotnet add package NUnit NUnit3TestAdapter`)
 ```
 The next installation commands include all this + [compiler.nvim dependencies](https://github.com/Zeioth/Compiler.nvim/wiki/how-to-install-the-required-dependencies) + [dooku.nvim dependencies](https://github.com/Zeioth/dooku.nvim#required-dependencies).
 
