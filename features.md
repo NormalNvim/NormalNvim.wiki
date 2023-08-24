@@ -60,5 +60,5 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "scss"      ✅ All good
 "toml"      ✅ All good
 "typescript" ✅ All good
-"yaml"       ✅ All good, but errors on save cuz lsp
+"yaml"       ✅ All good
 ```
