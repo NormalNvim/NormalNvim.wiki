@@ -44,6 +44,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "cs"        ✅ All good, but only works for dotnet projects.
 "css"       ✅ All god
 "cmake"     ✅ All good
+"fsharp"    ✅ All good, but only works for dotnet projects.
 "go"        ✅ All good
 "html"      ✅ All good
 "java"      ✅ All good
