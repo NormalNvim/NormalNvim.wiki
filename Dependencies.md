@@ -46,10 +46,9 @@ brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo in
 If you are on `Termux`, you can just copy paste this on the terminal
 
 ```sh
-# Note: dotnet is not available yet on termux, see: https://github.com/termux/termux-packages/issues/516
 pkg install -y ranger pynvim ripgrep yarn rust && pip install pytest && yarn add global jest typedoc jdoc && cargo install git-delta grcov && apk install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka pyinstaller python ruby perl lua dart make doxygen && go install golang.org/x/tools/cmd/godoc@latest
 
-# Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you need it).
+# Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you need it). This is likely too happen with flutter and dotnet.
 ```
 
 
