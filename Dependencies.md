@@ -28,10 +28,7 @@ paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && y
 If you are on `Ubuntu`/`Windows WLS`, you can just copy paste this on the terminal
 
 ```sh
-sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
-
-# If you need it, you must install manually
-# dart/flutter
+sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest && sudo snap install dart flutter --classic
 ```
 
 #### MacOS
@@ -47,7 +44,6 @@ If you are on `Termux`, you can just copy paste this on the terminal
 
 ```sh
 pkg install -y ranger pynvim ripgrep yarn rust && pip install pytest && yarn add global jest typedoc jdoc && cargo install git-delta grcov && apk install -y mingw-w64 dotnet-sdk mono openjdk-17 rust golang nasm r nuitka pyinstaller python ruby perl lua dart make doxygen && go install golang.org/x/tools/cmd/godoc@latest
-
 # Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you need it). This is likely too happen with flutter and dotnet.
 ```
 
