@@ -35,8 +35,7 @@ sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim py
 If you are on `MacOS`, you can just copy paste this on the terminal
 
 ```sh
-brew tap dart-lang/dart flutter/flutter homebrew/cask &&
-brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk flutter && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
+brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk flutter && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Termux
