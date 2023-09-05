@@ -118,12 +118,17 @@ maps.n["<Tab>"] = {
 }
 
 -- clipboard ---------------------------------------------------------------
--- only useful when the option clipboard is commented on ./1-options.lua
-maps.n["<C-y>"] = { '"+y<esc>', desc = "Copy to cliboard" }
-maps.x["<C-y>"] = { '"+y<esc>', desc = "Copy to cliboard" }
-maps.n["<C-d>"] = { '"+y<esc>dd', desc = "Copy to clipboard and delete line" }
-maps.x["<C-d>"] = { '"+y<esc>dd', desc = "Copy to clipboard and delete line" }
-maps.n["<C-p>"] = { '"+p<esc>', desc = "Paste from cliboard" }
+
+-- BUG: We disable these mappings on termux by default because <C-y>
+--      is the keycode for scrolling, and remapping it would break it.
+if not android then
+  -- only useful when the option clipboard is commented on ./1-options.lua
+  maps.n["<C-y>"] = { '"+y<esc>', desc = "Copy to cliboard" }
+  maps.x["<C-y>"] = { '"+y<esc>', desc = "Copy to cliboard" }
+  maps.n["<C-d>"] = { '"+y<esc>dd', desc = "Copy to clipboard and delete line" }
+  maps.x["<C-d>"] = { '"+y<esc>dd', desc = "Copy to clipboard and delete line" }
+  maps.n["<C-p>"] = { '"+p<esc>', desc = "Paste from cliboard" }
+end
 
 -- Make 'c' key not copy to clipboard when changing a character.
 maps.n["c"] = { '"_c', desc = "Change without yanking" }
@@ -1231,7 +1236,7 @@ end
 -- hop.nivm ----------------------------------------------------------------
 if is_available "hop.nvim" then
   -- Note that Even though we are using ENTER for hop, you can still select items
-  -- from the special menus 'quickfix', 'q?' and 'q:' using <C+ENTER>.
+  -- from special menus like 'quickfix', 'q?' and 'q:' with <C+ENTER>.
 
   maps.n["<C-m>"] = { -- The terminal undersand C-m and ENTER as the same key.
     function()
