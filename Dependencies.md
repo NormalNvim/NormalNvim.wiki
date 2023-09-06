@@ -42,7 +42,7 @@ brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install rustup-ini
 If you are on `Termux`, you can just copy paste this on the terminal
 
 ```sh
-pkg install -y ranger ripgrep yarn rust && pip install pynvim pytest && yarn add global jest typedoc jdoc && cargo install git-delta grcov && apk install -y mingw-w64 dotnet-sdk mono openjdk-17 kotlin rust golang nasm r nuitka pyinstaller python ruby perl lua dart make doxygen && go install golang.org/x/tools/cmd/godoc@latest
+pkg install -y ranger ripgrep yarn rust && pip install pynvim pytest && yarn add global jest typedoc jdoc && pkg install -y mingw-w64 dotnet-sdk mono openjdk-17 kotlin rust golang nasm r nuitka pyinstaller python ruby perl lua dart make doxygen && go install golang.org/x/tools/cmd/godoc@latest && cargo install git-delta grcov 
 # Note: If a package is not available on the termux repos, you will have to install it manually (or ignore it, if you don't need it). This is likely too happen with flutter and dotnet.
 ```
 
