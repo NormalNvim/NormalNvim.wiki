@@ -397,17 +397,15 @@ maps.n["<leader>b|"] = {
 -- tab movement quick aliases
 maps.n["<C-e>"] = {
   function()
-    require("base.utils.buffer").nav(-(vim.v.count > 0 and vim.v.count or 1))
+    require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
   end,
-  desc = "Previous buffer",
+  desc = "Next buffer",
 }
 maps.n["<C-n>"] = {
   function()
-
-    require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
-
+    require("base.utils.buffer").nav(-(vim.v.count > 0 and vim.v.count or 1))
   end,
-  desc = "Next buffer",
+  desc = "Previous buffer",
 }
 
 -- tabs
@@ -1213,7 +1211,10 @@ if is_available "markdown-preview.nivm" or is_available "markmap.nvim" or is_ava
   -- Markdown Mindmap
   if is_available "markmap.nvim" then
     maps.n["<leader>Dm"] = {
-      function() vim.cmd "MarkmapOpen" end,
+      function()
+        if android then vim.cmd "MarkmapWatch"
+        else vim.cmd "MarkmapOpen"end
+      end,
       desc = "Markmap",
     }
   end
