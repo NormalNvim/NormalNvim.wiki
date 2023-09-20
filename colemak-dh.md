@@ -296,6 +296,10 @@ maps.n["<leader>bw"] = { -- Closes the window
 --   function() require("base.utils.buffer").close(0, true) end,
 --   desc = "Force close buffer",
 -- }
+maps.n["<leader>ba"] = {
+  function() vim.cmd "wa" end,
+  desc = "Write all changed buffers",
+}
 maps.n["]b"] = {
   function()
     require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
@@ -397,13 +401,13 @@ maps.n["<leader>b|"] = {
 -- tab movement quick aliases
 maps.n["<C-e>"] = {
   function()
-    require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
+    require("base.utils.buffer").nav(-(vim.v.count > 0 and vim.v.count or 1))
   end,
   desc = "Next buffer",
 }
 maps.n["<C-n>"] = {
   function()
-    require("base.utils.buffer").nav(-(vim.v.count > 0 and vim.v.count or 1))
+    require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
   end,
   desc = "Previous buffer",
 }
@@ -492,7 +496,6 @@ maps.n["<S-PageUp>"] = {
 -- special cases -------------------------------------------------
 vim.api.nvim_create_autocmd("BufWinEnter", {
   desc = "Make q close help, man, quickfix, dap floats",
-  group = vim.api.nvim_create_augroup("q_close_windows", { clear = true }),
   callback = function(args)
     local buftype =
       vim.api.nvim_get_option_value("buftype", { buf = args.buf })
@@ -506,7 +509,6 @@ vim.api.nvim_create_autocmd("BufWinEnter", {
 })
 vim.api.nvim_create_autocmd("CmdwinEnter", {
   desc = "Make q close command history (q: and q?)",
-  group = vim.api.nvim_create_augroup("q_close_windows", { clear = true }),
   callback = function(args)
     vim.keymap.set(
       "n", "q", "<cmd>close<cr>",
