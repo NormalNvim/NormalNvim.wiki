@@ -20,7 +20,6 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 --       -> buffers/tabs                       [buffers]
 --       -> ui toggles                         [ui]
 --       -> shifted movement keys
---       -> cmdline autocompletion
 --       -> special cases
 
 --       ## Plugin bindings
@@ -493,19 +492,6 @@ maps.n["<S-PageUp>"] = {
   end,
   desc = "Page up exactly 20% of the total size of the buffer",
 }
-
--- cmdline audocompletion ---------------------------------------------------
--- Note: We don't remap C-i here, because it colides with tab. Use arrow keys.
-maps.c["<up>"] = { "<left>", desc = "Cmdline autocompletion (up)" }
-maps.c["<down>"] = { "<right>", desc = "Cmdline autocompletion (down)" }
-maps.c["<left>"] = { "<up>", desc = "Cmdline autocompletion (left)" }
-maps.c["<right>"] = { "<down>", desc = "Cmdline autocompletion (right)" }
-
--- We don't enable these on colemak-dh because C-i is the same term code as TAB.
--- maps.c["<C-e>"] = { "<left>", desc = "Cmdline autocompletion (up)" }
--- maps.c["<C-n>"] = { "<right>", desc = "Cmdline autocompletion (down)" }
--- maps.c["<C-m>"] = { "<up>", desc = "Cmdline autocompletion (left)" }
--- maps.c["<C-i>"] = { "<down>", desc = "Cmdline autocompletion (right)" }
 
 -- special cases -------------------------------------------------
 vim.api.nvim_create_autocmd("BufWinEnter", {
