@@ -20,6 +20,7 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 --       -> buffers/tabs                       [buffers]
 --       -> ui toggles                         [ui]
 --       -> shifted movement keys
+--       -> cmdline autocompletion
 --       -> special cases
 
 --       ## Plugin bindings
@@ -422,7 +423,7 @@ if is_available "zen-mode.nvim" then
   { function() ui.toggle_zen_mode() end, desc = "Zen mode" }
 end
 
--- ui toggles [ui ]---------------------------------------------------------
+-- ui toggles [ui] ---------------------------------------------------------
 maps.n["<leader>u"] = icons.u
 if is_available "nvim-autopairs" then
   maps.n["<leader>ua"] = { ui.toggle_autopairs, desc = "Autopairs" }
@@ -492,6 +493,13 @@ maps.n["<S-PageUp>"] = {
   end,
   desc = "Page up exactly 20% of the total size of the buffer",
 }
+
+-- cmdline audocompletion ---------------------------------------------------
+-- Note: We don't remap C-i here, because it colides with tab. Use arrow keys.
+maps.c["<up>"] = { "<left>", desc = "Cmdline autocompletion (up)" }
+maps.c["<down>"] = { "<right>", desc = "Cmdline autocompletion (down)" }
+maps.c["<left>"] = { "<up>", desc = "Cmdline autocompletion (left)" }
+maps.c["<right>"] = { "<down>", desc = "Cmdline autocompletion (right)" }
 
 -- special cases -------------------------------------------------
 vim.api.nvim_create_autocmd("BufWinEnter", {
@@ -1355,7 +1363,6 @@ maps.x["S"]     = { "B", desc = "Prev word (colemak-dh remap)" }
 -- find till
 maps.x["h"]     = { "t", desc = "Find untill (colemak-dh remap)" }
 maps.x["H"]     = { "T", desc = "Find untill (colemak-dh remap)" }
-
 
 utils.set_mappings(maps)
 ```
