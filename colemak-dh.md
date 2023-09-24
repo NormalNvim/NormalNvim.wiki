@@ -501,6 +501,12 @@ maps.c["<down>"] = { "<right>", desc = "Cmdline autocompletion (down)" }
 maps.c["<left>"] = { "<up>", desc = "Cmdline autocompletion (left)" }
 maps.c["<right>"] = { "<down>", desc = "Cmdline autocompletion (right)" }
 
+-- We don't enable these on colemak-dh because C-i is the same term code as TAB.
+-- maps.c["<C-e>"] = { "<left>", desc = "Cmdline autocompletion (up)" }
+-- maps.c["<C-n>"] = { "<right>", desc = "Cmdline autocompletion (down)" }
+-- maps.c["<C-m>"] = { "<up>", desc = "Cmdline autocompletion (left)" }
+-- maps.c["<C-i>"] = { "<down>", desc = "Cmdline autocompletion (right)" }
+
 -- special cases -------------------------------------------------
 vim.api.nvim_create_autocmd("BufWinEnter", {
   desc = "Make q close help, man, quickfix, dap floats",
