@@ -99,8 +99,7 @@ To toggle terminal press F7
 
 Normally NormalNvim auto generates the code documentation of your project
 
-* To open the documentation of your project press (COMING SOON)
-* To manually generate the documentation of your project press (COMING SOON)
+* To open the documentation of your project press Space + d + d
 
 Markdown preview
 
