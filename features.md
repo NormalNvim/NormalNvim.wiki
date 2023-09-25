@@ -24,7 +24,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 * documentation generators → Open documentation in browser.
 * markdown → preview an mental maps.
 * Unit tests → write and run your unit tests from within nvim.
-* E2e tess → write and run your e2e tests from within nvim.
+* E2e tests → write and run your e2e tests from within nvim.
 * Compile and run your code in nvim (WIP)
 * More powerful file exploring → Use neotree for your projects, and ranger for browsing filess across your computer with precission.
 * Ask ChatGPT
