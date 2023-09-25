@@ -43,7 +43,7 @@ To switch to another window press Ctrl + h/l/k/j
 #### Resizing window
 To resize a window press Ctrl + left/down/up/right arrow keys
 
-#### code motions
+#### Code motions
 
 * To move the cursor to a posision of the visible screen press ENTER
 * To go and comment lines press gcc
