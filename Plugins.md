@@ -11,7 +11,6 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 --       -> project.nvim           [project search + auto cd]
 --       -> trim.nvim              [auto trim spaces]
 --       -> stickybuf.nvim         [lock special buffers]
---       -> telescope-undo.nvim    [undo history]
 --       -> nvim-window-picker     [select buffer with a letter]
 --       -> smart-splits           [move and resize buffers]
 --       -> better-scape.nvim      [esc]
@@ -35,16 +34,17 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/2-ui.l
 -- Things that make the GUI better.
 
 --    Sections:
---       -> astrotheme                  [theme]
 --       -> tokyonight                  [theme]
+--       -> astrotheme                  [theme]
 --       -> alpha-nvim                  [greeter]
 --       -> nvim-notify                 [notifications]
---       -> indent-blankline.nvim       [guides]
+--       -> mini.indentscope            [guides]
 --       -> heirline                    [statusbar]
 --       -> telescope                   [search]
 --       -> telescope-fzf-native.nvim   [search backend]
 --       -> smart-splits                [window-dimming]
 --       -> dressing.nvim               [better ui elements]
+--       -> noice.nvim                  [better cmd/search line]
 --       -> nvim-web-devicons           [icons | ui]
 --       -> lspkind.nvim                [icons | lsp]
 --       -> nvim-scrollbar              [scrollbar]
