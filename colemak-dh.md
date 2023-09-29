@@ -402,13 +402,13 @@ maps.n["<leader>b|"] = {
 -- tab movement quick aliases
 maps.n["<C-e>"] = {
   function()
-    require("base.utils.buffer").nav(-(vim.v.count > 0 and vim.v.count or 1))
+    require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
   end,
   desc = "Next buffer",
 }
 maps.n["<C-n>"] = {
   function()
-    require("base.utils.buffer").nav(vim.v.count > 0 and vim.v.count or 1)
+    require("base.utils.buffer").nav(-(vim.v.count > 0 and vim.v.count or 1))
   end,
   desc = "Previous buffer",
 }
