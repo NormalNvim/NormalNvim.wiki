@@ -1205,7 +1205,7 @@ if is_available "nvim-ufo" then
   maps.n["zM"] =
     { function() require("ufo").closeAllFolds() end, desc = "Close all folds" }
   maps.n["zr"] = {
-    function() require("ufo").openFoldsExceptKinds() end,
+    function() require("ufo").openFoldsExceptKinds({}) end,
     desc = "Fold less",
   }
   maps.n["zm"] =
@@ -1214,6 +1214,18 @@ if is_available "nvim-ufo" then
     function() require("ufo").peekFoldedLinesUnderCursor() end,
     desc = "Peek fold",
   }
+  maps.n["zf"] =
+    { function() require("ufo").openAllFolds() end, desc = "Open all folds" }
+  maps.n["zz"] = { function()
+    local ufo = require("ufo")
+    if vim.b.comments_folded then
+      ufo.openAllFolds()
+      vim.b.comments_folded = false
+    else
+      ufo.openFoldsExceptKinds({'comment'}) -- Also allow region|imports
+      vim.b.comments_folded = true
+    end
+  end, desc = "Toggle comments" }
 end
 
 -- code docmentation [docs] -------------------------------------------------
