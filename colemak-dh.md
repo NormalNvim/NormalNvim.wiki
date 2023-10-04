@@ -1202,6 +1202,8 @@ maps.n["<leader>Te"] = {
 if is_available "nvim-ufo" then
   maps.n["zR"] =
     { function() require("ufo").openAllFolds() end, desc = "Open all folds" }
+  maps.n["zR"] =
+    { function() require("ufo").openAllFolds() end, desc = "Open all folds" }
   maps.n["zM"] =
     { function() require("ufo").closeAllFolds() end, desc = "Close all folds" }
   maps.n["zr"] = {
@@ -1216,16 +1218,12 @@ if is_available "nvim-ufo" then
   }
   maps.n["zf"] =
     { function() require("ufo").openAllFolds() end, desc = "Open all folds" }
-  maps.n["zz"] = { function()
-    local ufo = require("ufo")
-    if vim.b.comments_folded then
-      ufo.openAllFolds()
-      vim.b.comments_folded = false
-    else
-      ufo.openFoldsExceptKinds({'comment'}) -- Also allow region|imports
-      vim.b.comments_folded = true
-    end
-  end, desc = "Toggle comments" }
+  maps.n["zn"] =
+    { function() require("ufo").openFoldsExceptKinds({'comment'}) end,
+    desc = "Fold comments" }
+  maps.n["zN"] =
+    { function() require("ufo").openFoldsExceptKinds({'region'}) end,
+    desc = "Fold region" }
 end
 
 -- code docmentation [docs] -------------------------------------------------
