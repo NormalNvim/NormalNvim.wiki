@@ -5,7 +5,7 @@ ranger         # Necessary for Rnvimr.
 pynvim         # Necessary for Rnvimr.
 yarn           # Necessary for Markmap.
 rust           # Necessary for any dependency that requires rust.
-ripgrep        # Necessary for Spectre.
+fd             # Necessary for Spectre.
 delta          # Necessary for telescope-undo.
 grcov          # Necessary for test coverage.
 jest           # Necessary for neotest-jest (installed as yarn global add jest).
@@ -20,28 +20,28 @@ The next installation commands include all this + [compiler.nvim dependencies](h
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S ranger pynvim ripgrep git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest typedoc jdoc && cargo install cargo-nextest && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk dart kotlin elixir make go nasm r nuitka pyinstaller python ruby perl lua doxygen && go install golang.org/x/tools/cmd/godoc@latest
+paru -S ranger pynvim fd git-delta grcov rustup yarn pytest dotnet-sdk && yarn global add jest typedoc jdoc && cargo install cargo-nextest && paru -S mingw-w64 dotnet dotnet-sdk mono jdk-openjdk dart kotlin elixir make go nasm r nuitka pyinstaller python ruby perl lua doxygen && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Ubuntu / Windows WLS
 If you are on `Ubuntu`/`Windows WLS`, you can just copy paste this on the terminal
 
 ```sh
-sudo apt update && sudo apt install yarn ranger ripgrep && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest && sudo snap install dart flutter --classic
+sudo apt update && sudo apt install yarn ranger fd-find && pip install pynvim pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh && chmod +x ./dotnet-install.sh && ./dotnet-install.sh && rm -f ./dotnet-install.sh && sudo apt install mingw-w64 dotnet-sdk-7.0 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir make doxygen && pip install pyinstaller && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest && sudo snap install dart flutter --classic
 ```
 
 #### MacOS
 If you are on `MacOS`, you can just copy paste this on the terminal
 
 ```sh
-brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install rustup-init yarn ranger pynvim pytest ripgrep rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk flutter && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin elixir make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
+brew tap dart-lang/dart flutter/flutter homebrew/cask && brew install rustup-init yarn ranger pynvim pytest fd rip-delta && cargo install grcov && yarn add global jest typedoc jdoc && brew install --cask dotnet-sdk flutter && brew install mingw-w64 dotnet mono openjdk rust go nasm r pyinstaller python perl lua dart kotlin elixir make doxygen && pip install nuitka && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Termux
 If you are on `Termux`, you can just copy paste this on the terminal
 
 ```sh
-pkg install -y clang ranger binutils ripgrep yarn rust && pip install pynvim pytest nuitka pyinstaller && yarn add global jest typedoc jdoc && pkg install -y dotnet-sdk mono openjdk-17 kotlin rust golang nasm python ruby perl lua53 dart make elixir doxygen && go install golang.org/x/tools/cmd/godoc@latest && cargo install git-delta grcov
+pkg install -y clang ranger binutils fd yarn rust && pip install pynvim pytest nuitka pyinstaller && yarn add global jest typedoc jdoc && pkg install -y dotnet-sdk mono openjdk-17 kotlin rust golang nasm python ruby perl lua53 dart make elixir doxygen && go install golang.org/x/tools/cmd/godoc@latest && cargo install git-delta grcov
 ```
 You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
