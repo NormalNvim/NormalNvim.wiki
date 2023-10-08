@@ -47,7 +47,7 @@ You will have to manually install flutter, r, and dotnet as there is currently n
 
 #### Other distros
 * Copy/paste the arch dependencies into chatgpt.
-* Then write: `"How can I install these dependencies on <yourdistro>?"`.
+* Then write: `"How can I install these dependencies on <distro>?"`.
 
 ## Mason packages
 
