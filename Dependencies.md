@@ -46,7 +46,7 @@ pkg install -y clang ranger binutils fd yarn rust && pip install pynvim pytest n
 You will have to manually install flutter, r, and dotnet as there is currently no termux package for them.
 
 #### Other distros
-Copy/paste the arch dependencies into chatgpt, and ask it to convert them to your distro of preference.
+For NixOS, Fedora, and other distros, copy/paste the arch dependencies into chatgpt, and ask it to convert them to your distro of preference.
 
 ## Mason packages
 
