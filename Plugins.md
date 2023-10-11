@@ -25,6 +25,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 --       -> vim-matchup            [Improved % motion]
 --       -> hop.nvim               [go to word visually]
 --       -> nvim-autopairs         [auto close brackets]
+--       -> lsp_signature.nvim     [auto params help]
 ```
 
 ## UI
@@ -122,6 +123,6 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/4-dev.
 --       -> neotest.nvim                   [unit testing]
 --       -> nvim-coverage                  [code coverage]
 
---       ## NOT INSTALLED
---       -> distant.nvim                   [ssh to edit in a remote machine]
+--       ## LANGUAGE IMPROVEMENTS
+--       -> guttentags_plus                [auto generate C/C++ tags]
 ```
