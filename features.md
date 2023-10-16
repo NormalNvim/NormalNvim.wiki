@@ -20,13 +20,12 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 
 * UI for Search and replace in buffer (spectre)
 * UI for Search and replace in project (spectre)
-* documentation generators → Auto generate documentation as you code!!!
-* documentation generators → Open documentation in browser.
-* markdown → preview an mental maps.
+* [documentation generators](https://github.com/Zeioth/dooku.nvim) → Auto generate documentation as you code!!!
+* [documentation generators](https://github.com/Zeioth/dooku.nvim) → Open documentation in browser.
+* [markdown](https://github.com/Zeioth/markmap.nvim) → preview an mental maps.
 * Unit tests → write and run your unit tests from within nvim.
 * E2e tests → write and run your e2e tests from within nvim.
-* Compile and run your code in nvim (WIP)
-* More powerful file exploring → Use neotree for your projects, and ranger for browsing filess across your computer with precission.
+* More powerful file exploring → Use neotree for your projects, and ranger for browsing files across your computer with precision.
 * Ask ChatGPT
 * Save as sudo
 * ENTER to teleport the cursor to any point of the visible screen.
