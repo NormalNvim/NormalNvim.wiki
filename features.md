@@ -35,7 +35,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 ## Mason configs for
 
 ```
-"asm"       ✅ Formatter works but there is no linter.
+"asm"       ✅ All good but only LSP and formatter.
 "bash"      ✅ All good
 "comment"   ✅ All good
 "c"         ✅ All good
@@ -47,6 +47,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "go"        ✅ All good
 "html"      ✅ All good
 "java"      ✅ All good
+"javascript" ✅ All good
 "json/jsonc" ✅ All good
 "lua"       ✅ All good
 "make"      🔴 No parsers available
@@ -60,4 +61,5 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "toml"      ✅ All good
 "typescript" ✅ All good
 "yaml"       ✅ All good
+"zig"        ✅ For zig only LSP is available
 ```
