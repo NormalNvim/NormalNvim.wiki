@@ -35,7 +35,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 ## Mason configs for
 
 ```
-"asm"       ✅ All good but only LSP and formatter.
+"asm"       ✅ All good but only LSP and formatter exist.
 "bash"      ✅ All good
 "comment"   ✅ All good
 "c"         ✅ All good
