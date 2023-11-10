@@ -72,7 +72,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       -> garbage-day                    [lsp garbage collector]
 --       -> mason.nvim                     [lsp package manager]
 --       -> SchemaStore.nvim               [lsp schema manager]
---       -> null-ls                        [lsp code formatting]
+--       -> none-ls                        [lsp code formatting]
 --       -> neodev                         [lsp for nvim lua api]
 
 --       ## AUTO COMPLETON
