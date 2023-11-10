@@ -68,10 +68,12 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       -> nvim-colorizer                 [hex colors]
 
 --       ## LSP
---       -> SchemaStore.nvim               [lsp schema manager]
---       -> mason.nvim                     [lsp package manager]
 --       -> nvim-lspconfig                 [lsp config]
---       -> null-ls                        [code formatting]
+--       -> garbage-day                    [lsp garbage collector]
+--       -> mason.nvim                     [lsp package manager]
+--       -> SchemaStore.nvim               [lsp schema manager]
+--       -> null-ls                        [lsp code formatting]
+--       -> neodev                         [lsp for nvim lua api]
 
 --       ## AUTO COMPLETON
 --       -> nvim-cmp                       [auto completion engine]
