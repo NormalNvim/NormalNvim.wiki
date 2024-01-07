@@ -105,7 +105,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/4-dev.
 --       -> aerial.nvim                    [symbols tree]
 
 --       ## CODE DOCUMENTATION
---       -> dooku.nivm                     [html doc generator]
+--       -> dooku.nvim                     [html doc generator]
 --       -> markdown-preview.nvim          [markdown previewer]
 --       -> markmap.nvim                   [markdown mindmap]
 
