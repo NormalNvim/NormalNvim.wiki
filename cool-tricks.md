@@ -1,7 +1,7 @@
 Here you will find find cool tricks that would not fit in the manual (or no one would read them)
 
 ## Random
-* You can press the key 0 to go the the first character of the line
+* You can press the key 0 to go the the first character of the line.
 * You can visually select all with `ctrl+a` on normal mode.
 * In NormalNvim the key x doesn't yank. Take advantage of this in cases where you need to delete something before pasting without losing the clipboard.
 * You can explore the undo tree with Space+fu.
