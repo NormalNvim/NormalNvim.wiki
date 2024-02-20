@@ -20,7 +20,7 @@ The next installation commands include all this + [compiler.nvim dependencies](h
 If you are on `arch linux`, you can just copy paste this on the terminal
 
 ```sh
-paru -S --needed ranger-git python-pynvim fd git-delta grcov rustup yarn python-pytest && yarn global add jest typedoc jdoc && cargo install cargo-nextest && paru --needed -S mingw-w64-gcc dotnet-runtime dotnet-sdk aspnet-runtime-bin mono jdk-openjdk dart kotlin elixir npm nodejs typescript make go nasm r nuitka pyinstaller python ruby perl lua swift-bin doxygen && go install golang.org/x/tools/cmd/godoc@latest
+paru -S --needed "python" "python-pynvim" "fd" "git-delta" "grcov" "rustup" "yarn" "python-pytest" "mingw-w64-gcc" "dotnet-runtime" "dotnet-sdk" "aspnet-runtime" "mono" "jdk-openjdk" "dart" "kotlin" "elixir" "npm" "nodejs" "typescript" "make" "go" "nasm" "r" "nuitka" "python" "ruby" "perl" "lua" "pyinstaller" "swift-bin" "doxygen" && yarn global add "jest" "jsdoc" "typedoc" && cargo install "cargo-nextest" && go install golang.org/x/tools/cmd/godoc@latest
 ```
 
 #### Ubuntu / Windows WLS
