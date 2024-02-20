@@ -25,8 +25,9 @@ paru -S --needed "python" "python-pynvim" "fd" "git-delta" "grcov" "rustup" "yar
 #### Ubuntu / Windows WLS
 If you are on `Ubuntu`/`Windows WLS`, you can just copy paste this on the terminal
 
-```sh
-sudo apt update && sudo apt install yarn ranger fd-find python-pynvim python-pytest && yarn add global jest typedoc jdoc && curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh && cargo install git-delta grcov && sudo apt install mingw-w64 dotnet8 mono-complete default-jdk nasm r-base rustc golang-go python ruby perl lua5.3 kotlin elixir make nodejs npm node-typescript nuitka doxygen && pip install pyinstaller && go install golang.org/x/tools/cmd/godoc@latest && sudo snap install dart flutter --classic && wget https://swift.org/builds/swift-5.5-release/ubuntu2004/swift-5.5-RELEASE/swift-5.5-RELEASE-ubuntu20.04.tar.gz && tar -xzf swift-5.5-RELEASE-ubuntu20.04.tar.gz && sudo mv swift-5.5-RELEASE-ubuntu20.04 /opt/swift && export PATH=/opt/swift/usr/bin:"${PATH}"
+```
+sudo apt update && sudo apt install "yarn" "ranger" "rust-fd-find" "python-pynvim" "python-pytest" "delta" "rust-grcov" "rustup" "mingw-w64" "dotnet8" "monodevelop" "java-common" "nasm" "r-base"
+"rustc" "golang" "python" "ruby" "perl" "lua5.3" "kotlin" "elixir" "make" "nodejs" "npm" "node-typescript" "nuitka" && yarn global add "jest" && go install "golang.org/x/tools/cmd/godoc@latest" && sudo snap install --classic "dart" "flutter"
 ```
 
 #### MacOS
