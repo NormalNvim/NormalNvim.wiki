@@ -46,7 +46,7 @@ You will have to manually install flutter, r, and dotnet as there is currently n
 
 #### Fedora
 ```sh
-sudo dnf install rust-fd-find rust-git-delta rustup python3-pytest mingw64-gcc binutils dotnet6.0 dotnet-runtime-6.0 dotnet-sdk-6.0 aspnetcore-runtime-6.0 mono-complete java-21-openjdk elixir nodejs npm typescript make golang nasm R-rlang ruby perl lua swift-lang; pip install "pynvim" "pytest" "Nuitka" "pyinstaller"; npm install -g "yarn" "jest" "typescript" "jsdoc" "typedoc"; cargo install "cargo-nextest" "grcov"; go install "golang.org/x/tools/cmd/godoc@latest"
+sudo dnf install "rust-fd-find" "rust-git-delta" "rustup" "python3-pytest" "mingw64-gcc" "binutils" "dotnet6.0" "dotnet-runtime-6.0" "dotnet-sdk-6.0" "aspnetcore-runtime-6.0" "mono-complete" "java-21-openjdk" "elixir" "nodejs" "npm" "typescript" "make" "golang" "nasm" "R-rlang" "ruby" "perl" "lua" "swift-lang"; pip install "pynvim" "pytest" "Nuitka" "pyinstaller"; npm install -g "yarn" "jest" "typescript" "jsdoc" "typedoc"; cargo install "cargo-nextest" "grcov"; go install "golang.org/x/tools/cmd/godoc@latest"
 ```
 
 #### Other distros
