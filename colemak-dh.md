@@ -337,7 +337,7 @@ maps.n["<leader>bC"] = {
 }
 maps.n["<leader>bb"] = {
   function()
-    require("base.utils.status").heirline.buffer_picker(
+    require("heirline-components.all").heirline.buffer_picker(
       function(bufnr) vim.api.nvim_win_set_buf(0, bufnr) end
     )
   end,
@@ -345,7 +345,7 @@ maps.n["<leader>bb"] = {
 }
 maps.n["<leader>bd"] = {
   function()
-    require("base.utils.status").heirline.buffer_picker(
+    require("heirline-components.all").heirline.buffer_picker(
       function(bufnr) require("base.utils.buffer").close(bufnr) end
     )
   end,
@@ -382,7 +382,7 @@ maps.n["<leader>bsm"] = {
 }
 maps.n["<leader>b\\"] = {
   function()
-    require("base.utils.status").heirline.buffer_picker(function(bufnr)
+    require("heirline-components.all").heirline.buffer_picker(function(bufnr)
       vim.cmd.split()
       vim.api.nvim_win_set_buf(0, bufnr)
     end)
@@ -391,7 +391,7 @@ maps.n["<leader>b\\"] = {
 }
 maps.n["<leader>b|"] = {
   function()
-    require("base.utils.status").heirline.buffer_picker(function(bufnr)
+    require("heirline-components.all").heirline.buffer_picker(function(bufnr)
       vim.cmd.vsplit()
       vim.api.nvim_win_set_buf(0, bufnr)
     end)
@@ -542,17 +542,14 @@ if is_available "alpha-nvim" then
   maps.n["<leader>h"] = {
     function()
       local wins = vim.api.nvim_tabpage_list_wins(0)
-      if
-        #wins > 1
-        and vim.api.nvim_get_option_value("filetype", { win = wins[1] })
+      if #wins > 1
+          and vim.api.nvim_get_option_value("filetype", { win = wins[1] })
           == "neo-tree"
       then
         vim.fn.win_gotoid(wins[2]) -- go to non-neo-tree window to toggle alpha
       end
       require("alpha").start(false, require("alpha").default_config)
-      if is_available "mini.indentscope" then
-        vim.b.miniindentscope_disable = true
-      end
+      vim.b.miniindentscope_disable = true
     end,
     desc = "Home screen",
   }
