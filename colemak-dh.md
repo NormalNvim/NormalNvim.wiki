@@ -268,16 +268,21 @@ maps.n["<leader>pU"] =
 
 -- mason
 if is_available "mason.nvim" then
-  maps.n["<leader>pm"] = { "<cmd>Mason<cr>", desc = "Mason Installer" }
+  maps.n["<leader>pm"] = { "<cmd>Mason<cr>", desc = "Mason Install" }
   maps.n["<leader>pM"] = { "<cmd>MasonUpdateAll<cr>", desc = "Mason Update" }
+end
+
+-- treesitter
+if is_available "nvim-treesitter" then
+  maps.n["<leader>pt"] = { "<cmd>TSUpdate<cr>", desc = "Treesitter Update" }
 end
 
 -- nvim updater
 maps.n["<leader>pa"] =
-  { "<cmd>NvimUpdatePackages<cr>", desc = "Update Plugins and Mason" }
-maps.n["<leader>pA"] = { "<cmd>NvimUpdate<cr>", desc = "Nvim Update" }
-maps.n["<leader>pv"] = { "<cmd>NvimVersion<cr>", desc = "Nvim Version" }
-maps.n["<leader>pl"] = { "<cmd>NvimChangelog<cr>", desc = "Nvim Changelog" }
+{ "<cmd>NvimUpdatePlugins<cr>", desc = "Update Plugins and Mason" }
+maps.n["<leader>pD"] = { "<cmd>NvimUpdateConfig<cr>", desc = "Distro update" }
+maps.n["<leader>pv"] = { "<cmd>NvimVersion<cr>", desc = "Distro version" }
+maps.n["<leader>pc"] = { "<cmd>NvimChangelog<cr>", desc = "Distro Changelog" }
 
 -- buffers/tabs [buffers ]--------------------------------------------------
 maps.n["<leader>c"] = { -- Closes window and buffer at the same time.
