@@ -1,8 +1,8 @@
 Copy paste this into the mappings file. These mappings are updated at the same time as the qwerty mappings, because I actually use colemak-dh myself. So rest assured.
 
 ```lua
--- nvim keybindings (colemak-dh).
---
+-- Keybindings (colemak-dh).
+
 -- DESCRIPTION:
 -- All mappings are defined here, and on "../utils/lsp.lua".
 -- Note that "../utils/lsp.lua" will always prevail over "mappings.lua".
@@ -68,7 +68,7 @@ local utils = require "base.utils"
 local get_icon = utils.get_icon
 local is_available = utils.is_available
 local ui = require "base.utils.ui"
-local maps = require("base.utils").empty_map_table()
+local maps = require("base.utils").get_mappings_template()
 local is_android = vim.fn.isdirectory('/system') == 1   -- true if on android
 
 -- -------------------------------------------------------------------------
@@ -1286,7 +1286,7 @@ end
 -- A function we call from the script to start lsp.
 ---@return table lsp_mappings #
 function M.lsp_mappings(client, bufnr)
-  local lsp_mappings = require("base.utils").empty_map_table()
+  local lsp_mappings = require("base.utils").get_mappings_template()
   local has_capability = require("base.utils.lsp").has_capability
 
   lsp_mappings.n["<leader>ld"] = { function() vim.diagnostic.open_float() end, desc = "Hover diagnostics" }
