@@ -11,7 +11,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 --       -> project.nvim           [project search + auto cd]
 --       -> trim.nvim              [auto trim spaces]
 --       -> stickybuf.nvim         [lock special buffers]
---       -> nvim-window-picker     [select buffer with a letter]
+--       -> mini.bufremove         [smart bufdelete]
 --       -> smart-splits           [move and resize buffers]
 --       -> better-scape.nvim      [esc]
 --       -> toggleterm.nvim        [term]
@@ -26,6 +26,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 --       -> hop.nvim               [go to word visually]
 --       -> nvim-autopairs         [auto close brackets]
 --       -> lsp_signature.nvim     [auto params help]
+--       -> distroupdate.nvim      [distro update]
 ```
 
 ## UI
@@ -35,12 +36,17 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/2-ui.l
 -- Things that make the GUI better.
 
 --    Sections:
+-- User interface
+-- Things that make the GUI better.
+
+--    Sections:
 --       -> tokyonight                  [theme]
 --       -> astrotheme                  [theme]
 --       -> alpha-nvim                  [greeter]
 --       -> nvim-notify                 [notifications]
 --       -> mini.indentscope            [guides]
---       -> heirline                    [statusbar]
+--       -> heirline-components.nvim    [ui components]
+--       -> heirline                    [ui components]
 --       -> telescope                   [search]
 --       -> telescope-fzf-native.nvim   [search backend]
 --       -> smart-splits                [window-dimming]
@@ -68,14 +74,16 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       -> nvim-colorizer                 [hex colors]
 
 --       ## LSP
---       -> nvim-lspconfig                 [lsp config]
---       -> garbage-day                    [lsp garbage collector]
+--       -> nvim-java                      [java support]
+--       -> mason-lspconfig                [auto start lsp]
+--       -> nvim-lspconfig                 [lsp configs]
 --       -> mason.nvim                     [lsp package manager]
 --       -> SchemaStore.nvim               [lsp schema manager]
 --       -> none-ls                        [lsp code formatting]
 --       -> neodev                         [lsp for nvim lua api]
+--       -> garbage-day                    [lsp garbage collector]
 
---       ## AUTO COMPLETON
+--       ## AUTO COMPLETION
 --       -> nvim-cmp                       [auto completion engine]
 --       -> cmp-nvim-buffer                [auto completion buffer]
 --       -> cmp-nvim-path                  [auto completion path]
