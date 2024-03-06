@@ -4,8 +4,7 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 -- Keybindings (colemak-dh).
 
 -- DESCRIPTION:
--- All mappings are defined here, and on "../utils/lsp.lua".
--- Note that "../utils/lsp.lua" will always prevail over "mappings.lua".
+-- All mappings are defined here.
 
 --    Sections:
 --
