@@ -49,6 +49,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "java"      ✅ All good
 "javascript" ✅ All good
 "json/jsonc" ✅ All good
+"kotlin"    ✅ All good
 "lua"       ✅ All good
 "make"      🔴 No parsers available
 "markdown"  ✅ Formatter OK, but we don't want syntax highling by default.
