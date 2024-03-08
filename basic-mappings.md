@@ -57,7 +57,7 @@ To resize a window press Ctrl + left/down/up/right arrow keys
 * To go to the previous change press ctrl + i
 
 #### Which key
-You can use which key plugin to get a menu of some helpful key bindings by pressing Space
+You can show all key bindings in the screen by pressing Space
 
 
 ## Advanced
