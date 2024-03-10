@@ -277,8 +277,6 @@ if is_available "nvim-treesitter" then
 end
 
 -- nvim updater
-maps.n["<leader>pa"] =
-{ "<cmd>NvimUpdatePlugins<cr>", desc = "Update all packages" }
 maps.n["<leader>pD"] = { "<cmd>NvimDistroUpdate<cr>", desc = "Distro update" }
 maps.n["<leader>pv"] = { "<cmd>NvimVersion<cr>", desc = "Distro version" }
 maps.n["<leader>pc"] = { "<cmd>NvimChangelog<cr>", desc = "Distro changelog" }
