@@ -51,7 +51,7 @@ Every time NormalNvim implements a new feature, we contribute to other open sour
 "json/jsonc" ✅ All good
 "kotlin"    ✅ All good
 "lua"       ✅ All good
-"make"      🔴 No parsers available
+"make"      ✅ Linter only
 "markdown"  ✅ Formatter OK, but we don't want syntax highling by default.
 "perl"      ✅ For perl only LSP is available
 "python"    ✅ All good
