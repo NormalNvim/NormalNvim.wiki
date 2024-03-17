@@ -1,4 +1,4 @@
-You can check if you have all the optional dependencies with the command `:checkhealth base`
+You can check if you have all the dependencies with the command `:checkhealth base`
 
 ```sh
 ranger         # Necessary for Rnvimr.
