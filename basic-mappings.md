@@ -8,8 +8,8 @@ These are the basic keybindings. Press Space to see all the key mappings.
 #### Close buffer
 To close the current buffer press Space + c
 
-#### Opening LSP symbols
-To toggle the symbols tree press Space + ls
+#### Opening code tree
+To toggle the code tree tree press Space + i
 
 #### Show diagnostics
 To see line diagnostics press Space + lD
