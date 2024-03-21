@@ -1149,7 +1149,7 @@ if is_available "neotest" then
   }
   maps.n["<leader>TT"] = {
     function() require("neotest").output_panel.toggle() end,
-    desc = "output panel",
+    desc = "Output panel",
   }
 end
 
