@@ -68,7 +68,7 @@ local get_icon = utils.get_icon
 local is_available = utils.is_available
 local ui = require "base.utils.ui"
 local maps = require("base.utils").get_mappings_template()
-local is_android = vim.fn.isdirectory('/system') == 1   -- true if on android
+local is_android = vim.fn.isdirectory('/data') == 1 -- true if on android
 
 -- -------------------------------------------------------------------------
 --
@@ -447,7 +447,6 @@ maps.n["<leader>ud"] = { ui.toggle_diagnostics, desc = "Diagnostics" }
 maps.n["<leader>uD"] = { ui.set_indent, desc = "Change indent setting" }
 maps.n["<leader>ug"] = { ui.toggle_signcolumn, desc = "Signcolumn" }
 maps.n["<leader>ul"] = { ui.toggle_statusline, desc = "Statusline" }
-maps.n["<leader>uL"] = { ui.toggle_codelens, desc = "CodeLens" }
 maps.n["<leader>un"] = { ui.change_number, desc = "Change line numbering" }
 maps.n["<leader>uN"] = { ui.toggle_ui_notifications, desc = "UI notifications" }
 maps.n["<leader>uP"] = { ui.toggle_paste, desc = "Paste mode" }
@@ -1260,14 +1259,14 @@ if is_available "hop.nvim" then
 
   maps.n["<C-m>"] = { -- The terminal undersand C-m and ENTER as the same key.
     function()
-      require "hop"
+      require("hop")
       vim.cmd("silent! HopWord")
     end,
     desc = "Hop to word",
   }
   maps.x["<C-m>"] = { -- The terminal undersand C-m and ENTER as the same key.
     function()
-      require "hop"
+      require("hop")
       vim.cmd ("silent! HopWord")
     end,
     desc = "Hop to word",
@@ -1336,6 +1335,7 @@ function M.lsp_mappings(client, bufnr)
       function() vim.lsp.codelens.run() end,
       desc = "LSP CodeLens run",
     }
+    maps.n["<leader>uL"] = { ui.toggle_codelens, desc = "CodeLens" }
   end
 
   lsp_mappings.n["<leader>lL"] = {
