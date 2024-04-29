@@ -7,7 +7,6 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 -- All mappings are defined here.
 
 --    Sections:
---
 --       ## Base bindings
 --       -> icons displayed on which-key.nvim
 --       -> standard operations
@@ -30,17 +29,17 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 --       -> session manager
 --       -> smart-splits.nvim
 --       -> aerial.nvim
+--       -> litee-calltree.nvim
 --       -> telescope.nivm                     [find]
 --       -> toggleterm.nvim
 --       -> dap.nvim                           [debugger]
 --       -> tests                              [tests]
---       -> toggletasks                        [compile/run]
 --       -> nvim-ufo
 --       -> code documentation                 [docs]
 --       -> ask chatgpt                        [neural]
 --       -> hop.nvim
 --       -> mason-lspconfig.nvim               [lsp]
---
+
 --       ## Remaps
 --       -> colemak-dh remaps
 --
@@ -763,6 +762,42 @@ if is_available "aerial.nvim" then
     { function() require("aerial").toggle() end, desc = "Aerial" }
 end
 
+-- letee-calltree.nvimm ------------------------------------------------------------
+if is_available "litee-calltree.nvim" then
+  -- For every buffer, look for the one with filetype "calltree" and focus it.
+  local calltree_delay = 1500 -- first run? wait a big longer
+  local function focus_calltree()
+    -- Note: No go to the previous cursor position, press ctrl+i / ctrl+o
+    vim.defer_fn(function()
+      for _, win in ipairs(vim.api.nvim_list_wins()) do
+        local buf = vim.api.nvim_win_get_buf(win)
+        local ft = vim.api.nvim_buf_get_option(buf, 'filetype')
+
+        if ft == "calltree" then
+          vim.api.nvim_set_current_win(win)
+          return true
+        end
+      end
+    end, calltree_delay)
+    calltree_delay = 100
+  end
+  maps.n["gj"] = {
+    function()
+      vim.lsp.buf.incoming_calls()
+      focus_calltree()
+    end,
+    desc = "Call tree (incoming)"
+  }
+  maps.n["gJ"] =
+  {
+    function()
+      vim.lsp.buf.outgoing_calls()
+      focus_calltree()
+    end,
+    desc = "Call tree (outgoing)"
+  }
+end
+
 -- telescope.nvim [find] ----------------------------------------------------
 if is_available "telescope.nvim" then
   maps.n["<leader>f"] = icons.f
@@ -1163,14 +1198,16 @@ end
 if is_available "nvim-coverage" then
   maps.n["<leader>Tc"] = {
     function()
-      utils.notify(
-        "Attemping to find coverage/lcov.info in project root...",
-        3
-      )
       require("coverage").load(false)
       require("coverage").summary()
     end,
     desc = "Coverage",
+  }
+  maps.n["<leader>TC"] = {
+    function()
+      ui.toggle_coverage_signs()
+    end,
+    desc = "Coverage signs (toggle)",
   }
 end
 
@@ -1277,13 +1314,13 @@ end
 -- WARNING: Don't delete this section, or you won't have LSP keymappings
 
 -- A function we call from the script to start lsp.
----@return table lsp_mappings #
+-- @return table lsp_mappings
 function M.lsp_mappings(client, bufnr)
-  --- Helper function to check if any active LSP clients
-  --- given a filter provide a specific capability.
-  ---@param capability string The server capability to check for (example: "documentFormattingProvider").
-  ---@param filter vim.lsp.get_active_clients.filter|nil A valid get_active_clients filter (see function docs).
-  ---@return boolean # `true` if any of the clients provide the capability.
+  -- Helper function to check if any active LSP clients
+  -- given a filter provide a specific capability.
+  -- @param capability string The server capability to check for (example: "documentFormattingProvider").
+  -- @param filter vim.lsp.get_active_clients.filter|nil A valid get_active_clients filter (see function docs).
+  -- @return boolean # `true` if any of the clients provide the capability.
   local function has_capability(capability, filter)
     for _, lsp_client in ipairs(vim.lsp.get_active_clients(filter)) do
       if lsp_client.supports_method(capability) then return true end
