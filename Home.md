@@ -1,6 +1,6 @@
 Welcome to the NormalNvim wiki!
 
-* [how to use](https://github.com/NormalNvim/NormalNvim/wiki/basic-mappings) (user manual and mappings)
+* [basic mappings](https://github.com/NormalNvim/NormalNvim/wiki/basic-mappings) (user manual and mappings)
 * [plugins included](https://github.com/NormalNvim/NormalNvim/wiki/plugins)
 * [list of features](https://github.com/NormalNvim/NormalNvim/wiki/features)
 * [cool tricks](https://github.com/NormalNvim/NormalNvim/wiki/cool-tricks)
