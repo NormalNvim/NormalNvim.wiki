@@ -1,6 +1,3 @@
-Copy paste this into the mappings file. These mappings are updated at the same time as the qwerty mappings, because I actually use colemak-dh myself. So rest assured.
-
-```lua
 -- Keybindings (colemak-dh).
 
 -- DESCRIPTION:
@@ -1399,7 +1396,10 @@ function M.lsp_mappings(client, bufnr)
     and not vim.tbl_contains(formatting.disabled, client.name) then
 
     lsp_mappings.n["<leader>lf"] = {
-      function() vim.lsp.buf.format(M.format_opts) end,
+      function()
+        vim.lsp.buf.format(M.format_opts)
+        vim.cmd('checktime') -- update buffer to reflect changes.
+      end,
       desc = "Format buffer",
     }
     lsp_mappings.v["<leader>lf"] = lsp_mappings.n["<leader>lf"]
@@ -1706,4 +1706,3 @@ maps.x["H"]     = { "T", desc = "Find untill (colemak-dh remap)" }
 
 utils.set_mappings(maps)
 return M
-```
