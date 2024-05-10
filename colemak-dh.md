@@ -1,3 +1,5 @@
+Copy paste this into the mappings file. These mappings are updated at the same time as the qwerty mappings, because I actually use colemak-dh myself. So rest assured.
+```
 -- Keybindings (colemak-dh).
 
 -- DESCRIPTION:
@@ -1706,3 +1708,4 @@ maps.x["H"]     = { "T", desc = "Find untill (colemak-dh remap)" }
 
 utils.set_mappings(maps)
 return M
+```
