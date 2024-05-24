@@ -770,7 +770,7 @@ if is_available "litee-calltree.nvim" then
     vim.defer_fn(function()
       for _, win in ipairs(vim.api.nvim_list_wins()) do
         local buf = vim.api.nvim_win_get_buf(win)
-        local ft = vim.api.nvim_buf_get_option(buf, 'filetype')
+        local ft = vim.api.nvim_get_option_value('filetype', { buf = buf })
 
         if ft == "calltree" then
           vim.api.nvim_set_current_win(win)
@@ -903,7 +903,8 @@ if is_available "telescope.nvim" then
     function()
       require("telescope.builtin").live_grep {
         additional_args = function(args)
-          return vim.list_extend(args, { "--hidden", "--no-ignore" })
+          args.additional_args = { "--hidden", "--no-ignore" }
+          return args.additional_args
         end,
       }
     end,
@@ -1318,10 +1319,10 @@ function M.lsp_mappings(client, bufnr)
   -- Helper function to check if any active LSP clients
   -- given a filter provide a specific capability.
   -- @param capability string The server capability to check for (example: "documentFormattingProvider").
-  -- @param filter vim.lsp.get_active_clients.filter|nil A valid get_active_clients filter (see function docs).
+  -- @param filter vim.lsp.get_clients.filter|nil A valid get_clients filter (see function docs).
   -- @return boolean # `true` if any of the clients provide the capability.
   local function has_capability(capability, filter)
-    for _, lsp_client in ipairs(vim.lsp.get_active_clients(filter)) do
+    for _, lsp_client in ipairs(vim.lsp.get_clients(filter)) do
       if lsp_client.supports_method(capability) then return true end
     end
     return false
@@ -1510,13 +1511,11 @@ function M.lsp_mappings(client, bufnr)
 
   if client.supports_method "textDocument/inlayHint" then
     if vim.b.inlay_hints_enabled == nil then vim.b.inlay_hints_enabled = vim.g.inlay_hints_enabled end
-    if vim.lsp.inlay_hint then -- TODO: remove this check after dropping support for Neovim v0.9
-      if vim.b.inlay_hints_enabled then vim.lsp.inlay_hint.enable(true, { bufnr = bufnr }) end
-      lsp_mappings.n["<leader>uH"] = {
-        function() require("base.utils.ui").toggle_buffer_inlay_hints(bufnr) end,
-        desc = "LSP inlay hints (buffer)",
-      }
-    end
+    if vim.b.inlay_hints_enabled then vim.lsp.inlay_hint.enable(true, { bufnr = bufnr }) end
+    lsp_mappings.n["<leader>uH"] = {
+      function() require("base.utils.ui").toggle_buffer_inlay_hints(bufnr) end,
+      desc = "LSP inlay hints (buffer)",
+    }
   end
 
   if client.supports_method "textDocument/references" then
