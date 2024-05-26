@@ -74,4 +74,4 @@ This enable the new neovim motions and verbs.
 
 ## Tell me more
 
-* Don't worry if `:LSPInfo` don't show a formatter enabled for all languages. `none-ls` can format most languages without installing a mason adapter. We only install formatters for the cases where is necessary.
+* Don't worry if `:LSPInfo` don't show a formatter enabled for all languages. Sometimes, the LSP servers is capable of doing it and there is no need for it.
