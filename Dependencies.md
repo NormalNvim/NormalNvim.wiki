@@ -74,4 +74,4 @@ This enable the new neovim motions and verbs.
 
 ## Tell me more
 
-* Don't worry if `:LSPInfo` don't show a formatter enabled for all languages. Sometimes, the LSP servers is capable of doing it and there is no need for it.
+* Don't worry if `:LSPInfo` don't show a formatter enabled for all languages. Some LSP servers know how to handle that.
