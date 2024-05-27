@@ -7,6 +7,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 -- Core behaviors
 -- Things that add new behaviors.
 
+--    Sections:
 --       -> ranger file browser    [ranger]
 --       -> project.nvim           [project search + auto cd]
 --       -> trim.nvim              [auto trim spaces]
@@ -20,22 +21,19 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 --       -> neotree file browser   [neotree]
 --       -> nvim-ufo               [folding mod]
 --       -> nvim-neoclip           [nvim clipboard]
---       -> zen.nvim               [distraction free mode]
+--       -> zen-mode.nvim          [distraction free mode]
 --       -> suda.vim               [write as sudo]
 --       -> vim-matchup            [Improved % motion]
 --       -> hop.nvim               [go to word visually]
 --       -> nvim-autopairs         [auto close brackets]
 --       -> lsp_signature.nvim     [auto params help]
+--       -> nvim-lightbulb         [lightbulb for code actions]
 --       -> distroupdate.nvim      [distro update]
 ```
 
 ## UI
 See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/2-ui.lua)
 ```lua
--- User interface
--- Things that make the GUI better.
-
---    Sections:
 -- User interface
 -- Things that make the GUI better.
 
@@ -70,7 +68,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       ## TREE SITTER
 --       -> nvim-treesitter                [syntax highlight]
 --       -> nvim-ts-autotag                [treesitter understand html tags]
---       -> nvim-ts-context-commentstring  [treesitter comments]
+--       -> ts-comments.nvim               [treesitter comments]
 --       -> nvim-colorizer                 [hex colors]
 
 --       ## LSP
@@ -78,7 +76,8 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       -> mason-lspconfig                [auto start lsp]
 --       -> nvim-lspconfig                 [lsp configs]
 --       -> mason.nvim                     [lsp package manager]
---       -> SchemaStore.nvim               [lsp schema manager]
+--       -> SchemaStore.nvim               [mason extra schemas]
+--       -> none-ls-autoload.nvim          [mason package loader]
 --       -> none-ls                        [lsp code formatting]
 --       -> neodev                         [lsp for nvim lua api]
 --       -> garbage-day                    [lsp garbage collector]
@@ -98,9 +97,6 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/4-dev.
 -- Things you actively use for coding.
 
 --    Sections:
---       ## COMMENTS
---       -> comment.nvim                   [comment with a key]
-
 --       ## SNIPPETS
 --       -> luasnip                        [snippet engine]
 --       -> friendly-snippets              [snippet templates]
@@ -111,6 +107,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/4-dev.
 
 --       ## ANALYZER
 --       -> aerial.nvim                    [symbols tree]
+--       -> litee-calltree.nvim            [calltree]
 
 --       ## CODE DOCUMENTATION
 --       -> dooku.nvim                     [html doc generator]
