@@ -1357,7 +1357,6 @@ function M.lsp_mappings(client, bufnr)
   -- Codelens
   utils.add_autocmds_to_buffer("lsp_codelens_refresh", bufnr, {
     events = { "InsertLeave", "BufEnter" },
-    once = true,
     desc = "Refresh codelens",
     callback = function(args)
       if client.supports_method "textDocument/codeLens" then
@@ -1405,7 +1404,6 @@ function M.lsp_mappings(client, bufnr)
   then
     utils.add_autocmds_to_buffer("lsp_auto_format", bufnr, {
       events = "BufWritePre",
-      once = true,
       desc = "Autoformat on save",
       callback = function()
         if not has_capability("textDocument/formatting", { bufnr = bufnr }) then
@@ -1433,7 +1431,6 @@ function M.lsp_mappings(client, bufnr)
   utils.add_autocmds_to_buffer("lsp_document_highlight", bufnr, {
     {
       events = { "CursorHold", "CursorHoldI" },
-      once = true,
       desc = "highlight references when cursor holds",
       callback = function()
         if has_capability("textDocument/documentHighlight", { bufnr = bufnr }) then
