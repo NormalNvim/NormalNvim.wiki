@@ -1356,7 +1356,7 @@ function M.lsp_mappings(client, bufnr)
 
   -- Codelens
   utils.add_autocmds_to_buffer("lsp_codelens_refresh", bufnr, {
-    events = { "InsertLeave", "BufEnter" },
+    events = { "InsertLeave" },
     desc = "Refresh codelens",
     callback = function(args)
       if client.supports_method "textDocument/codeLens" then
@@ -1364,8 +1364,7 @@ function M.lsp_mappings(client, bufnr)
       end
     end,
   })
-  if client.supports_method "textDocument/codeLens" then
-    -- enable codelens on LspAttach
+  if client.supports_method "textDocument/codeLens" then -- on LspAttach
     if vim.g.codelens_enabled then vim.lsp.codelens.refresh({ bufnr = 0 }) end
   end
 
