@@ -98,7 +98,7 @@ maps.n["k"] =
   { "v:count == 0 ? 'gk' : 'k'", expr = true, desc = "Move cursor up" }
 maps.n["<leader>w"] = { "<cmd>w<cr>", desc = "Save" }
 maps.n["<leader>W"] =
-  { function() vim.cmd "SudaWrite" end, desc = "Save as sudo" }
+  { function() vim.cmd("SudaWrite") end, desc = "Save as sudo" }
 maps.n["<leader>n"] = { "<cmd>enew<cr>", desc = "New file" }
 maps.n["<Leader>/"] = { "gcc", remap = true, desc = "Toggle comment line" }
 maps.x["<Leader>/"] = { "gc", remap = true, desc = "Toggle comment" }
@@ -198,7 +198,7 @@ maps.x["P"] = { "p", desc = "Yank what you are going to override, then paste" }
 maps.n["<ESC>"] = {
   function()
     if vim.fn.hlexists "Search" then
-      vim.cmd "nohlsearch"
+      vim.cmd("nohlsearch")
     else
       vim.api.nvim_feedkeys(
         vim.api.nvim_replace_termcodes("<ESC>", true, true, true),
@@ -304,7 +304,7 @@ maps.n["<leader>bw"] = { -- Closes the window
 --   desc = "Force close buffer",
 -- }
 maps.n["<leader>ba"] = {
-  function() vim.cmd "wa" end,
+  function() vim.cmd("wa") end,
   desc = "Write all changed buffers",
 }
 maps.n["]b"] = {
@@ -611,7 +611,7 @@ end
 -- git fugitive
 if is_available "vim-fugitive" then
   maps.n["<leader>gP"] = {
-    function() vim.cmd ":GBrowse" end,
+    function() vim.cmd(":GBrowse") end,
     desc = "Open in github ",
   }
 end
@@ -621,7 +621,7 @@ if vim.fn.executable "lazygit" == 1 then -- if lazygit exists, show it
     function()
       local git_dir = vim.fn.finddir(".git", vim.fn.getcwd() .. ";")
       if git_dir ~= "" then
-        vim.cmd "TermExec cmd='lazygit && exit'"
+        vim.cmd("TermExec cmd='lazygit && exit'")
       else
         utils.notify("Not a git repository", vim.log.levels.WARN)
       end
@@ -635,9 +635,9 @@ if vim.fn.executable "gitui" == 1 then -- if gitui exists, show it
       local git_dir = vim.fn.finddir(".git", vim.fn.getcwd() .. ";")
       if git_dir ~= "" then
         if vim.fn.executable "keychain" == 1 then
-          vim.cmd 'TermExec cmd="eval `keychain --eval ~/.ssh/github.key` && gitui && exit"'
+          vim.cmd('TermExec cmd="eval `keychain --eval ~/.ssh/github.key` && gitui && exit"')
         else
-          vim.cmd "TermExec cmd='gitui && exit'"
+          vim.cmd("TermExec cmd='gitui && exit'")
         end
       else
         utils.notify("Not a git repository", vim.log.levels.WARN)
@@ -648,9 +648,12 @@ if vim.fn.executable "gitui" == 1 then -- if gitui exists, show it
 end
 
 -- file browsers ------------------------------------
--- ranger
-if is_available "rnvimr" then
-  maps.n["<leader>r"] = { "<cmd>RnvimrToggle<cr>", desc = "Ranger" }
+-- yazi
+if is_available("yazi.nvim") then
+  maps.n["<leader>r"] = {
+    function() require("yazi").toggle() end,
+    desc = "File browser",
+  }
 end
 
 -- neotree
@@ -936,7 +939,7 @@ if is_available "telescope.nvim" then
   -- extra - project.nvim
   if is_available "project.nvim" then
     maps.n["<leader>fp"] = {
-      function() vim.cmd "Telescope projects" end,
+      function() vim.cmd("Telescope projects") end,
       desc = "Find project",
     }
   end
@@ -992,27 +995,27 @@ if is_available "telescope.nvim" then
   if is_available "compiler.nvim" and is_available "overseer.nvim" then
     maps.n["<leader>m"] = icons.c
     maps.n["<leader>mm"] = {
-      function() vim.cmd "CompilerOpen" end,
+      function() vim.cmd("CompilerOpen") end,
       desc = "Open compiler",
     }
     maps.n["<leader>mr"] = {
-      function() vim.cmd "CompilerRedo" end,
+      function() vim.cmd("CompilerRedo") end,
       desc = "Compiler redo",
     }
     maps.n["<leader>mt"] = {
-      function() vim.cmd "CompilerToggleResults" end,
+      function() vim.cmd("CompilerToggleResults") end,
       desc = "Compiler results",
     }
     maps.n["<F6>"] = {
-      function() vim.cmd "CompilerOpen" end,
+      function() vim.cmd("CompilerOpen") end,
       desc = "Open compiler",
     }
     maps.n["<S-F6>"] = {
-      function() vim.cmd "CompilerRedo" end,
+      function() vim.cmd("CompilerRedo") end,
       desc = "Compiler redo",
     }
     maps.n["<S-F7>"] = {
-      function() vim.cmd "CompilerToggleResults" end,
+      function() vim.cmd("CompilerToggleResults") end,
       desc = "Compiler resume",
     }
   end
@@ -1202,11 +1205,11 @@ end
 
 -- Extra - nodejs testing commands
 maps.n["<leader>Ta"] = {
-  function() vim.cmd "TestNodejs" end,
+  function() vim.cmd("TestNodejs") end,
   desc = "All",
 }
 maps.n["<leader>Te"] = {
-  function() vim.cmd "TestNodejsE2e" end,
+  function() vim.cmd("TestNodejsE2e") end,
   desc = "E2e",
 }
 
@@ -1246,7 +1249,7 @@ if is_available "markdown-preview.nivm" or is_available "markmap.nvim" or is_ava
   -- Markdown preview
   if is_available "markdown-preview.nvim" then
     maps.n["<leader>Dp"] = {
-      function() vim.cmd "MarkdownPreview" end,
+      function() vim.cmd("MarkdownPreview") end,
       desc = "Markdown preview",
     }
   end
@@ -1255,8 +1258,8 @@ if is_available "markdown-preview.nivm" or is_available "markmap.nvim" or is_ava
   if is_available "markmap.nvim" then
     maps.n["<leader>Dm"] = {
       function()
-        if is_android then vim.cmd "MarkmapWatch"
-        else vim.cmd "MarkmapOpen"end
+        if is_android then vim.cmd("MarkmapWatch")
+        else vim.cmd("MarkmapOpen") end
       end,
       desc = "Markmap",
     }
@@ -1264,7 +1267,7 @@ if is_available "markdown-preview.nivm" or is_available "markmap.nvim" or is_ava
 
   if is_available "dooku.nvim" then
     maps.n["<leader>Dd"] = {
-      function() vim.cmd ":DookuGenerate" end,
+      function() vim.cmd(":DookuGenerate") end,
       desc = "Open documentation",
     }
   end
@@ -1293,7 +1296,7 @@ if is_available "hop.nvim" then
   maps.x["<C-m>"] = { -- The terminal undersand C-m and ENTER as the same key.
     function()
       require("hop")
-      vim.cmd ("silent! HopWord")
+      vim.cmd("silent! HopWord")
     end,
     desc = "Hop to word",
   }
