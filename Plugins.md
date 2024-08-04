@@ -8,7 +8,7 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/1-base
 -- Things that add new behaviors.
 
 --    Sections:
---       -> ranger file browser    [ranger]
+--       -> yazi file browser      [yazi]
 --       -> project.nvim           [project search + auto cd]
 --       -> trim.nvim              [auto trim spaces]
 --       -> stickybuf.nvim         [lock special buffers]
@@ -69,7 +69,8 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       -> nvim-treesitter                [syntax highlight]
 --       -> nvim-ts-autotag                [treesitter understand html tags]
 --       -> ts-comments.nvim               [treesitter comments]
---       -> nvim-colorizer                 [hex colors]
+--       -> markdown.nvim                  [markdown highlights]
+--       -> nvim-highlight-colors          [hex colors]
 
 --       ## LSP
 --       -> nvim-java                      [java support]
@@ -79,8 +80,8 @@ See [here](https://github.com/NormalNvim/NormalNvim/blob/main/lua/plugins/3-dev-
 --       -> SchemaStore.nvim               [mason extra schemas]
 --       -> none-ls-autoload.nvim          [mason package loader]
 --       -> none-ls                        [lsp code formatting]
---       -> neodev                         [lsp for nvim lua api]
 --       -> garbage-day                    [lsp garbage collector]
+--       -> lazydev                        [lua lsp for nvim plugins]
 
 --       ## AUTO COMPLETION
 --       -> nvim-cmp                       [auto completion engine]
