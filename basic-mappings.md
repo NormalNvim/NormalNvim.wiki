@@ -12,7 +12,7 @@ These are the basic keybindings. Press Space to see all the key mappings.
 To close the current buffer press `Space + c`
 
 ### Opening code tree
-To toggle the code tree tree (aerial) press `Space + i`
+To toggle the code tree (aerial) press `Space + i`
 
 ## Show diagnostics
 To see line diagnostics press `Space + lD`
