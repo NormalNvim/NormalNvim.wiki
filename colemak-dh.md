@@ -23,13 +23,14 @@ Copy paste this into the mappings file. These mappings are updated at the same t
 
 --       ## Plugin bindings
 --       -> alpha-nvim
+--       -> nvmenu
 --       -> git                                [git]
 --       -> file browsers
 --       -> session manager
 --       -> smart-splits.nvim
 --       -> aerial.nvim
 --       -> litee-calltree.nvim
---       -> telescope.nivm                     [find]
+--       -> telescope.nvim                     [find]
 --       -> toggleterm.nvim
 --       -> dap.nvim                           [debugger]
 --       -> tests                              [tests]
@@ -753,7 +754,7 @@ if is_available("resession.nvim") then
   }
 end
 
--- smart-splits.nivm --------------------------------------------------------
+-- smart-splits.nvim --------------------------------------------------------
 if is_available("smart-splits.nvim") then
   -- cycle window
   maps.n["<C-l>"] = {
@@ -1292,7 +1293,7 @@ end
 -- code docmentation [docs] -------------------------------------------------
 
 if
-    is_available("markdown-preview.nivm")
+    is_available("markdown-preview.nvim")
     or is_available("markmap.nvim")
     or is_available("dooku.nvim")
 then
@@ -1491,7 +1492,7 @@ function M.lsp_mappings(client, bufnr)
     autoformat.ignore_filetypes or {}
   ) or not vim.tbl_contains(autoformat.ignore_filetypes, filetype)
 
-if is_autoformat_enabled and is_filetype_allowed and is_filetype_ignored then
+  if is_autoformat_enabled and is_filetype_allowed and is_filetype_ignored then
     utils.add_autocmds_to_buffer("lsp_auto_format", bufnr, {
       events = "BufWritePre", -- Trigger before save
       desc = "Autoformat on save",
