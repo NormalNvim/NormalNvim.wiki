@@ -431,7 +431,7 @@ maps.n["<leader>b|"] = {
   desc = "Vertical split buffer from tabline",
 }
 
--- tab movement quick aliases
+-- quick buffer switching
 maps.n["<C-e>"] = {
   function()
     require("heirline-components.buffer").nav(
