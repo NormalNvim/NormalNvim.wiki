@@ -594,7 +594,7 @@ if is_available("alpha-nvim") then
       local wins = vim.api.nvim_tabpage_list_wins(0)
       if
           #wins > 1
-          and vim.api.nvim_get_option_value("filetype", { win = wins[1] })
+          and vim.api.nvim_get_option_value("filetype", {})
           == "neo-tree"
       then
         vim.fn.win_gotoid(wins[2]) -- go to non-neo-tree window to toggle alpha
